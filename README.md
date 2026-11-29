@@ -79,6 +79,7 @@ which ran from 12 July to 19 October 2026. The numbered resource tables and the 
 - [Daily Magic](#daily-magic)
 - [Gallery](#gallery)
 - [What I Missed](#what-i-missed)
+- [Labs](#labs)
 - [Worthy Talks](#worthy-talks)
 - [Worthy Posts and Articles](#worthy-posts-and-articles)
 - [Worthy Publications](#worthy-publications)
@@ -133,7 +134,17 @@ Click a card for its day note.
 The 🕰️ **Catch-up** track: what happened in AI from October 2024 to December 2025, one milestone per lesson,
 each from its primary source (the paper, the launch post or the docs). A month fills in here the day it is taught.
 
-<sub><i>Empty until the first catch-up day is published. Catch-up days run every Wednesday and Saturday from 2 December 2026.</i></sub>
+<sub><i>The first catch-up lesson goes live today, Sunday 29 November 2026, at 18:00 EET, as an extra lesson on Day 7. From 2 December 2026, catch-up days run every Wednesday and Saturday.</i></sub>
+
+# Labs
+
+[(Back to top)](#table-of-contents)
+
+Every Sunday, one small lab you can run yourself in under an hour: a single Python file, run with
+[uv](https://docs.astral.sh/uv/), using Claude or a free local model through Ollama. Each one makes a
+lesson from the week visible on your own screen.
+
+<sub><i>Lab 1, See a model think, goes live today, Sunday 29 November 2026, at 18:30 EET. Then one new lab every Sunday evening.</i></sub>
 
 # Worthy Talks
 
@@ -203,6 +214,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 3. **The picture** - one card per day, built from a few fixed shapes (a flow, a before-and-after, a stack, a loop, a grid) so the eye learns the language. Every card is kept in the [Gallery](GALLERY.md).
 4. **The timestamp** - every lesson links to the minute where it is said. Captions are auto-generated, so names and terms that could not be verified are marked as unverified instead of guessed.
 5. **The post** - the same lesson goes out on X, Bluesky, Threads and LinkedIn at 06:50 EET, with the card.
+6. **The lab** - every Sunday evening, one runnable lab in [labs/](labs/) and its own post.
 
 Every claim traces back to the source or it does not ship. No invented numbers, no invented quotes.
 
@@ -230,6 +242,7 @@ Nothing goes out until I have done the final edit, review and agree to publish i
 | Breaking a source into lessons, with timestamps | Claude Code |
 | Drafting the day note and the four posts | Claude Code |
 | Drawing the day card | Claude Code, from a fixed template I approved |
+| Writing the Sunday lab code | Claude Code |
 | Final edit, review, and the decision to publish | **Me** |
 | Publishing to LinkedIn | **Me**, pasted by hand |
 

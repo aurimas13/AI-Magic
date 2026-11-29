@@ -115,14 +115,14 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 
 [(Back to top)](#table-of-contents)
 
-The three latest cards, in day order: the picture posted that day on every platform, with its idea in one line.
-Click a card for its day note.
+The three latest cards of any kind, oldest of the three on the left: the daily lesson, the 🕰️ catch-up and the 🧪 lab,
+each exactly as it was posted on every platform, with its idea in one line. Click a card for its note, or a lab card for its code.
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-005.md"><img src="assets/cards/day-005.png" width="100%" alt="Day 5: Swap the builder, keep the pipeline"></a><br><sub><b>Day 5 · <a href="days/day-005.md">Swap the builder, keep the pipeline</a></b><br>Like a bakery that gets a super-fast mixer: the recipe, the ovens and the taste tests all stay the same.</sub></td>
-<td width="33%" valign="top" align="center"><a href="days/day-006.md"><img src="assets/cards/day-006.png" width="100%" alt="Day 6: Build the workshop first"></a><br><sub><b>Day 6 · <a href="days/day-006.md">Build the workshop first</a></b><br>Better power tools don't make an artist paint more pictures; they let them make braver, finer ones.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-007.md"><img src="assets/cards/day-007.png" width="100%" alt="Day 7: Keep score of your AI predictions"></a><br><sub><b>Day 7 · <a href="days/day-007.md">Keep score of your AI predictions</a></b><br>Like writing your guess for the football score before the match, then checking it honestly afterwards.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-007-catchup.md"><img src="assets/cards/day-007-catchup.png" width="100%" alt="Day 7 · Catch-up · Oct 2024: Claude learns to use a computer"></a><br><sub><b>Day 7 · 🕰️ Catch-up · Oct 2024 · <a href="days/day-007-catchup.md">Claude learns to use a computer</a></b><br>Like teaching a friend to use your laptop by letting them look at the screen and move the mouse themselves.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="100%" alt="Lab 1: See a model think"></a><br><sub><b>🧪 Lab 1 · <a href="labs/01-see-a-model-think/">See a model think</a></b><br>The same puzzle with thinking off and on: compare the answer, the seconds and the tokens.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 
@@ -149,9 +149,9 @@ Every Sunday, one small lab you can run yourself in under an hour: a single Pyth
 [uv](https://docs.astral.sh/uv/), using Claude or a free local model through Ollama. Each one makes a
 lesson from the week visible on your own screen.
 
-| **Number** | **Date** | **Lab** | **What you see** | **Run** | **Level** |
-|---|---|---|---|---|---|
-| 1 | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
+| **Number** | **Card** | **Date** | **Lab** | **What you see** | **Run** | **Level** |
+|---|---|---|---|---|---|---|
+| 1 | <a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="160" alt="Lab 1 card"></a> | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
 
 **Next lab:** Sunday 6 December 2026, 18:30 EET - Lab 2: A 30-line MCP server
 

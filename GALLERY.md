@@ -2,13 +2,17 @@
 
 <h1 align="center">AI Magic Gallery</h1>
 
-<p align="center">Every day card published so far, in day order from Day 1: the picture that went out that morning on X, Bluesky,
-Threads and LinkedIn under <b>#AIMagic</b>. Each card opens its day note, with the source, the timestamp and the full lesson.</p>
+<p align="center">Every card published so far, in the order it was posted, from Day 1: the picture that went out on X,
+Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one timeline: the <b>daily lesson</b>,
+the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
+A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic table</a> · <a href="assets/cards/">All card files</a></p>
+<p align="center"><b>So far:</b> 7 daily, 1 catch-up, 1 lab</p>
+
+<p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
 <details open>
-<summary><b>November 2026</b> · 7 cards</summary>
+<summary><b>November 2026</b> · 7 daily, 1 catch-up, 1 lab</summary>
 
 <table>
 <tr>
@@ -23,8 +27,8 @@ Threads and LinkedIn under <b>#AIMagic</b>. Each card opens its day note, with t
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-007.md"><img src="assets/cards/day-007.png" width="100%" alt="Day 7: Keep score of your AI predictions"></a><br><sub><b>Day 7 · <a href="days/day-007.md">Keep score of your AI predictions</a></b><br>Like writing your guess for the football score before the match, then checking it honestly afterwards.</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-007-catchup.md"><img src="assets/cards/day-007-catchup.png" width="100%" alt="Day 7 · Catch-up · Oct 2024: Claude learns to use a computer"></a><br><sub><b>Day 7 · 🕰️ Catch-up · Oct 2024 · <a href="days/day-007-catchup.md">Claude learns to use a computer</a></b><br>Like teaching a friend to use your laptop by letting them look at the screen and move the mouse themselves.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="100%" alt="Lab 1: See a model think"></a><br><sub><b>🧪 Lab 1 · <a href="labs/01-see-a-model-think/">See a model think</a></b><br>The same puzzle with thinking off and on: compare the answer, the seconds and the tokens.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 

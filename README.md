@@ -134,7 +134,7 @@ Click a card for its day note.
 The 🕰️ **Catch-up** track: what happened in AI from October 2024 to December 2025, one milestone per lesson,
 each from its primary source (the paper, the launch post or the docs). A month fills in here the day it is taught.
 
-<sub><i>The first catch-up lesson goes live today, Sunday 29 November 2026, at 18:00 EET, as an extra lesson on Day 7. From 2 December 2026, catch-up days run every Wednesday and Saturday.</i></sub>
+<sub><i>The first catch-up lesson goes live today, Sunday 29 November 2026, at 18:00 EET, as an extra lesson on Day 7. The second arrives on Wednesday 2 December 2026, and after that one every Wednesday and Saturday.</i></sub>
 
 # Labs
 
@@ -144,7 +144,7 @@ Every Sunday, one small lab you can run yourself in under an hour: a single Pyth
 [uv](https://docs.astral.sh/uv/), using Claude or a free local model through Ollama. Each one makes a
 lesson from the week visible on your own screen.
 
-<sub><i>Lab 1, See a model think, goes live today, Sunday 29 November 2026, at 18:30 EET. Then one new lab every Sunday evening.</i></sub>
+<sub><i>Lab 1, See a model think, goes live today, Sunday 29 November 2026, at 18:30 EET. Lab 2 arrives on Sunday 6 December 2026, and after that one new lab every Sunday evening.</i></sub>
 
 # Worthy Talks
 
@@ -169,7 +169,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 
 Blog posts, threads and essays used as sources, each added on the day it is shared.
 
-<sub><i>Empty until its first source is shared. Filling begins on 23 November 2026.</i></sub>
+<sub><i>Still waiting for its first source. Only [Worthy Talks](#worthy-talks) has started filling so far (from 23 November 2026); this table fills on the day its first source is shared.</i></sub>
 
 # Worthy Publications
 
@@ -177,7 +177,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 
 Papers and technical reports used as sources, each added on the day it is shared.
 
-<sub><i>Empty until its first source is shared. Filling begins on 23 November 2026.</i></sub>
+<sub><i>Still waiting for its first source. Only [Worthy Talks](#worthy-talks) has started filling so far (from 23 November 2026); this table fills on the day its first source is shared.</i></sub>
 
 # Worthy Repositories and Tools
 
@@ -185,7 +185,7 @@ Papers and technical reports used as sources, each added on the day it is shared
 
 Repositories and tools used as sources, each added on the day it is shared.
 
-<sub><i>Empty until its first source is shared. Filling begins on 23 November 2026.</i></sub>
+<sub><i>Still waiting for its first source. Only [Worthy Talks](#worthy-talks) has started filling so far (from 23 November 2026); this table fills on the day its first source is shared.</i></sub>
 
 # Visual Glossary
 

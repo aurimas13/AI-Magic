@@ -109,6 +109,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 5 | 2026-11-27 | [Swap the builder, keep the pipeline](days/day-005.md) | Most of a software factory is decades-old engineering; making it agentic means replacing the step where someone builds the thing. | Dex Horthy, Factory | [▶ 02:32](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=152s) | **[Medium]** |
 | 6 | 2026-11-28 | [Build the workshop first](days/day-006.md) | Armin Ronacher argues for building the atelier, or workshop, before the software factory: tools for ambitious, high-quality software. | Armin Ronacher, Earendil | [▶ 00:00](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=0s) | **[Medium]** |
 | 7 | 2026-11-29 | [Keep score of your AI predictions](days/day-007.md) | Thariq lists his right and wrong AI calls, because people quietly forget the predictions they got wrong. | Thariq Shihipar, Independent | [▶ 00:30](https://www.youtube.com/watch?v=xRJMiaUoD_8&t=30s) | **[Medium]** |
+| 7 | 2026-11-29 | 🕰️ [Claude learns to use a computer](days/day-007-catchup.md) | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. | Anthropic | [§ Teaching Claude to navigate computers, responsibly](https://www.anthropic.com/news/3-5-models-and-computer-use) | **[Beginner]** |
 
 # Gallery
 
@@ -134,7 +135,11 @@ Click a card for its day note.
 The 🕰️ **Catch-up** track: what happened in AI from October 2024 to December 2025, one milestone per lesson,
 each from its primary source (the paper, the launch post or the docs). A month fills in here the day it is taught.
 
-<sub><i>The first catch-up lesson goes live today, Sunday 29 November 2026, at 18:00 EET, as an extra lesson on Day 7. The second arrives on Wednesday 2 December 2026, and after that one every Wednesday and Saturday.</i></sub>
+| **Month** | **What happened** | **Lesson** |
+|---|---|---|
+| Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
+
+**Next catch-up:** Wednesday 2 December 2026 - MCP: one plug for every tool
 
 # Labs
 
@@ -169,7 +174,9 @@ broken into many separate lessons, spread across the calendar so consecutive day
 
 Blog posts, threads and essays used as sources, each added on the day it is shared.
 
-<sub><i>Still waiting for its first source. Only [Worthy Talks](#worthy-talks) has started filling so far (from 23 November 2026); this table fills on the day its first source is shared.</i></sub>
+| **Number** | **Title** | **Description** | **Link** |
+|---|---|---|---|
+| 1 | Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. ([Day 7](days/day-007-catchup.md)) | [Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku](https://www.anthropic.com/news/3-5-models-and-computer-use) |
 
 # Worthy Publications
 
@@ -197,7 +204,9 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Bottleneck | The slowest step in a line of steps; everything else waits for it, like one narrow door out of a busy room. | [Day 2](days/day-002.md) |
 | Canary release | Showing a change to a few users first, like testing the bath water with one toe. | [Day 5](days/day-005.md) |
 | CI | Continuous integration: robots that run the checks every time someone pushes code. | [Day 5](days/day-005.md) |
+| Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
+| OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |

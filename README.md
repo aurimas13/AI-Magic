@@ -149,7 +149,11 @@ Every Sunday, one small lab you can run yourself in under an hour: a single Pyth
 [uv](https://docs.astral.sh/uv/), using Claude or a free local model through Ollama. Each one makes a
 lesson from the week visible on your own screen.
 
-<sub><i>Lab 1, See a model think, goes live today, Sunday 29 November 2026, at 18:30 EET. Lab 2 arrives on Sunday 6 December 2026, and after that one new lab every Sunday evening.</i></sub>
+| **Number** | **Date** | **Lab** | **What you see** | **Run** | **Level** |
+|---|---|---|---|---|---|
+| 1 | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
+
+**Next lab:** Sunday 6 December 2026, 18:30 EET - Lab 2: A 30-line MCP server
 
 # Worthy Talks
 

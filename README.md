@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-7%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-8%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -110,6 +110,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 6 | 2026-11-28 | [Build the workshop first](days/day-006.md) | Armin Ronacher argues for building the atelier, or workshop, before the software factory: tools for ambitious, high-quality software. | Armin Ronacher, Earendil | [▶ 00:00](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=0s) | **[Medium]** |
 | 7 | 2026-11-29 | [Keep score of your AI predictions](days/day-007.md) | Thariq lists his right and wrong AI calls, because people quietly forget the predictions they got wrong. | Thariq Shihipar, Independent | [▶ 00:30](https://www.youtube.com/watch?v=xRJMiaUoD_8&t=30s) | **[Medium]** |
 | 7 | 2026-11-29 | 🕰️ [Claude learns to use a computer](days/day-007-catchup.md) | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. | Anthropic | [§ Teaching Claude to navigate computers, responsibly](https://www.anthropic.com/news/3-5-models-and-computer-use) | **[Beginner]** |
+| 8 | 2026-11-30 | [Why AI feels both huge and small](days/day-008.md) | Benchmarks say models passed humans long ago, yet much of the world looks unchanged. Both facts are true at once. | Diogo Almeida, TypeSafe AI | [▶ 00:00](https://www.youtube.com/watch?v=Cyt3LU8TyNc&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -120,9 +121,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-007.md"><img src="assets/cards/day-007.png" width="100%" alt="Day 7: Keep score of your AI predictions"></a><br><sub><b>Day 7 · <a href="days/day-007.md">Keep score of your AI predictions</a></b><br>Like writing your guess for the football score before the match, then checking it honestly afterwards.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-007-catchup.md"><img src="assets/cards/day-007-catchup.png" width="100%" alt="Day 7 · Catch-up · Oct 2024: Claude learns to use a computer"></a><br><sub><b>Day 7 · 🕰️ Catch-up · Oct 2024 · <a href="days/day-007-catchup.md">Claude learns to use a computer</a></b><br>Like teaching a friend to use your laptop by letting them look at the screen and move the mouse themselves.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="100%" alt="Lab 1: See a model think"></a><br><sub><b>🧪 Lab 1 · <a href="labs/01-see-a-model-think/">See a model think</a></b><br>The same puzzle with thinking off and on: compare the answer, the seconds and the tokens.<br><code>uv run lab.py</code></sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-008.md"><img src="assets/cards/day-008.png" width="100%" alt="Day 8: Why AI feels both huge and small"></a><br><sub><b>Day 8 · <a href="days/day-008.md">Why AI feels both huge and small</a></b><br>A toy robot that wins every quiz at school, yet still can't tidy your room. Clever and not yet useful everywhere.</sub></td>
 </tr>
 </table>
 
@@ -171,6 +172,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 1 lesson so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 1 lesson so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
+| 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 
 # Worthy Posts and Articles
 
@@ -205,11 +207,13 @@ Repositories and tools used as sources, each added on the day it is shared.
 | **Term** | **Like I'm 5** | **First seen** |
 |---|---|---|
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
+| Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
 | Bottleneck | The slowest step in a line of steps; everything else waits for it, like one narrow door out of a busy room. | [Day 2](days/day-002.md) |
 | Canary release | Showing a change to a few users first, like testing the bath water with one toe. | [Day 5](days/day-005.md) |
 | CI | Continuous integration: robots that run the checks every time someone pushes code. | [Day 5](days/day-005.md) |
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
+| Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |

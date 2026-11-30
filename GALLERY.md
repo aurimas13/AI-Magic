@@ -7,12 +7,12 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 7 daily, 1 catch-up, 1 lab</p>
+<p align="center"><b>So far:</b> 8 daily, 1 catch-up, 1 lab</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
 <details open>
-<summary><b>November 2026</b> · 7 daily, 1 catch-up, 1 lab</summary>
+<summary><b>November 2026</b> · 8 daily, 1 catch-up, 1 lab</summary>
 
 <table>
 <tr>
@@ -29,6 +29,11 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <td width="33%" valign="top" align="center"><a href="days/day-007.md"><img src="assets/cards/day-007.png" width="100%" alt="Day 7: Keep score of your AI predictions"></a><br><sub><b>Day 7 · <a href="days/day-007.md">Keep score of your AI predictions</a></b><br>Like writing your guess for the football score before the match, then checking it honestly afterwards.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-007-catchup.md"><img src="assets/cards/day-007-catchup.png" width="100%" alt="Day 7 · Catch-up · Oct 2024: Claude learns to use a computer"></a><br><sub><b>Day 7 · 🕰️ Catch-up · Oct 2024 · <a href="days/day-007-catchup.md">Claude learns to use a computer</a></b><br>Like teaching a friend to use your laptop by letting them look at the screen and move the mouse themselves.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="100%" alt="Lab 1: See a model think"></a><br><sub><b>🧪 Lab 1 · <a href="labs/01-see-a-model-think/">See a model think</a></b><br>The same puzzle with thinking off and on: compare the answer, the seconds and the tokens.<br><code>uv run lab.py</code></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="days/day-008.md"><img src="assets/cards/day-008.png" width="100%" alt="Day 8: Why AI feels both huge and small"></a><br><sub><b>Day 8 · <a href="days/day-008.md">Why AI feels both huge and small</a></b><br>A toy robot that wins every quiz at school, yet still can't tidy your room. Clever and not yet useful everywhere.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

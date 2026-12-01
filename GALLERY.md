@@ -7,11 +7,11 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 8 daily, 1 catch-up, 1 lab</p>
+<p align="center"><b>So far:</b> 9 daily, 1 catch-up, 1 lab</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
-<details open>
+<details>
 <summary><b>November 2026</b> · 8 daily, 1 catch-up, 1 lab</summary>
 
 <table>
@@ -32,6 +32,19 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-008.md"><img src="assets/cards/day-008.png" width="100%" alt="Day 8: Why AI feels both huge and small"></a><br><sub><b>Day 8 · <a href="days/day-008.md">Why AI feels both huge and small</a></b><br>A toy robot that wins every quiz at school, yet still can't tidy your room. Clever and not yet useful everywhere.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+</details>
+
+<details open>
+<summary><b>December 2026</b> · 1 daily</summary>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="days/day-009.md"><img src="assets/cards/day-009.png" width="100%" alt="Day 9: The inverse pyramid of trust"></a><br><sub><b>Day 9 · <a href="days/day-009.md">The inverse pyramid of trust</a></b><br>Building a sandcastle: start with a solid base, add walls, check it, and only then write a sign on top.</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>

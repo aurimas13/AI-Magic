@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-9%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-10%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -112,6 +112,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 7 | 2026-11-29 | 🕰️ [Claude learns to use a computer](days/day-007-catchup.md) | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. | Anthropic | [§ Teaching Claude to navigate computers, responsibly](https://www.anthropic.com/news/3-5-models-and-computer-use) | **[Beginner]** |
 | 8 | 2026-11-30 | [Why AI feels both huge and small](days/day-008.md) | Benchmarks say models passed humans long ago, yet much of the world looks unchanged. Both facts are true at once. | Diogo Almeida, TypeSafe AI | [▶ 00:00](https://www.youtube.com/watch?v=Cyt3LU8TyNc&t=0s) | **[Medium]** |
 | 9 | 2026-12-01 | [The inverse pyramid of trust](days/day-009.md) | Spend most effort on code and deterministic checks, then verification, and only a little on prose rules. | Lauren Tan, SpaceXSI | [▶ 00:55](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=55s) | **[Medium]** |
+| 10 | 2026-12-02 | 🕰️ [MCP: one plug for every tool](days/day-010.md) | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. | Anthropic | [§ Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) | **[Beginner]** |
 
 # Gallery
 
@@ -122,9 +123,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="100%" alt="Lab 1: See a model think"></a><br><sub><b>🧪 Lab 1 · <a href="labs/01-see-a-model-think/">See a model think</a></b><br>The same puzzle with thinking off and on: compare the answer, the seconds and the tokens.<br><code>uv run lab.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-008.md"><img src="assets/cards/day-008.png" width="100%" alt="Day 8: Why AI feels both huge and small"></a><br><sub><b>Day 8 · <a href="days/day-008.md">Why AI feels both huge and small</a></b><br>A toy robot that wins every quiz at school, yet still can't tidy your room. Clever and not yet useful everywhere.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-009.md"><img src="assets/cards/day-009.png" width="100%" alt="Day 9: The inverse pyramid of trust"></a><br><sub><b>Day 9 · <a href="days/day-009.md">The inverse pyramid of trust</a></b><br>Building a sandcastle: start with a solid base, add walls, check it, and only then write a sign on top.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-010.md"><img src="assets/cards/day-010.png" width="100%" alt="Day 10 · Catch-up · Nov 2024: MCP: one plug for every tool"></a><br><sub><b>Day 10 · 🕰️ Catch-up · Nov 2024 · <a href="days/day-010.md">MCP: one plug for every tool</a></b><br>Like one charger plug that fits every device, so you stop needing a different cable for each one.</sub></td>
 </tr>
 </table>
 
@@ -140,8 +141,9 @@ each from its primary source (the paper, the launch post or the docs). A month f
 | **Month** | **What happened** | **Lesson** |
 |---|---|---|
 | Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
+| Nov 2024 | MCP: one plug for every tool (Anthropic, Model Context Protocol) | [Day 10](days/day-010.md) |
 
-**Next catch-up:** Wednesday 2 December 2026 - MCP: one plug for every tool
+**Next catch-up:** Saturday 5 December 2026 - o1 and paying for thinking time
 
 # Labs
 
@@ -184,6 +186,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 | **Number** | **Title** | **Description** | **Link** |
 |---|---|---|---|
 | 1 | Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. ([Day 7](days/day-007-catchup.md)) | [Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku](https://www.anthropic.com/news/3-5-models-and-computer-use) |
+| 2 | Introducing the Model Context Protocol | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. ([Day 10](days/day-010.md)) | [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) |
 
 # Worthy Publications
 
@@ -217,6 +220,8 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
 | Invariant | Something that must always stay true in a system, like 'a bank balance is never negative'. | [Day 9](days/day-009.md) |
 | Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
+| MCP client | The AI app that connects to MCP servers and uses what they offer. | [Day 10](days/day-010.md) |
+| MCP server | A small program that offers one system's data or actions to AI apps in the MCP format. | [Day 10](days/day-010.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |

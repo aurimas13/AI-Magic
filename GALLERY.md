@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 9 daily, 2 catch-up, 1 lab</p>
+<p align="center"><b>So far:</b> 10 daily, 2 catch-up, 1 lab</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,13 +40,13 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 1 daily, 1 catch-up</summary>
+<summary><b>December 2026</b> · 2 daily, 1 catch-up</summary>
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-009.md"><img src="assets/cards/day-009.png" width="100%" alt="Day 9: The inverse pyramid of trust"></a><br><sub><b>Day 9 · <a href="days/day-009.md">The inverse pyramid of trust</a></b><br>Building a sandcastle: start with a solid base, add walls, check it, and only then write a sign on top.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-010.md"><img src="assets/cards/day-010.png" width="100%" alt="Day 10 · Catch-up · Nov 2024: MCP: one plug for every tool"></a><br><sub><b>Day 10 · 🕰️ Catch-up · Nov 2024 · <a href="days/day-010.md">MCP: one plug for every tool</a></b><br>Like one charger plug that fits every device, so you stop needing a different cable for each one.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-011.md"><img src="assets/cards/day-011.png" width="100%" alt="Day 11: Forward pressure, back pressure"></a><br><sub><b>Day 11 · <a href="days/day-011.md">Forward pressure, back pressure</a></b><br>Like a garden hose: the tap decides when water starts, the nozzle decides what comes out.</sub></td>
 </tr>
 </table>
 

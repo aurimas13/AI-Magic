@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-11%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-12%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -114,6 +114,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 9 | 2026-12-01 | [The inverse pyramid of trust](days/day-009.md) | Spend most effort on code and deterministic checks, then verification, and only a little on prose rules. | Lauren Tan, SpaceXSI | [▶ 00:55](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=55s) | **[Medium]** |
 | 10 | 2026-12-02 | 🕰️ [MCP: one plug for every tool](days/day-010.md) | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. | Anthropic | [§ Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) | **[Beginner]** |
 | 11 | 2026-12-03 | [Forward pressure, back pressure](days/day-011.md) | Forward pressure starts work automatically; back pressure (agent review, tests, CI, linters) lets agents fix the easy problems first. | Dex Horthy, Factory | [▶ 04:07](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=247s) | **[Medium]** |
+| 12 | 2026-12-04 | [Same harness, longer runs](days/day-012.md) | Pi's core harness barely changed in a year, yet Armin Ronacher's sessions show fewer corrections and P90 runs from about 2.5 to 14+ minutes. | Armin Ronacher, Earendil | [▶ 02:49](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=169s) | **[Medium]** |
 
 # Gallery
 
@@ -124,9 +125,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-009.md"><img src="assets/cards/day-009.png" width="100%" alt="Day 9: The inverse pyramid of trust"></a><br><sub><b>Day 9 · <a href="days/day-009.md">The inverse pyramid of trust</a></b><br>Building a sandcastle: start with a solid base, add walls, check it, and only then write a sign on top.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-010.md"><img src="assets/cards/day-010.png" width="100%" alt="Day 10 · Catch-up · Nov 2024: MCP: one plug for every tool"></a><br><sub><b>Day 10 · 🕰️ Catch-up · Nov 2024 · <a href="days/day-010.md">MCP: one plug for every tool</a></b><br>Like one charger plug that fits every device, so you stop needing a different cable for each one.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-011.md"><img src="assets/cards/day-011.png" width="100%" alt="Day 11: Forward pressure, back pressure"></a><br><sub><b>Day 11 · <a href="days/day-011.md">Forward pressure, back pressure</a></b><br>Like a garden hose: the tap decides when water starts, the nozzle decides what comes out.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-012.md"><img src="assets/cards/day-012.png" width="100%" alt="Day 12: Same harness, longer runs"></a><br><sub><b>Day 12 · <a href="days/day-012.md">Same harness, longer runs</a></b><br>Like the same bicycle going further every month because the rider keeps getting stronger.</sub></td>
 </tr>
 </table>
 
@@ -174,7 +175,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 3 | "Software Fundamentals Matter More Than Ever" — Matt Pocock | Old software books, new agent problems: shared design, shared language, deep modules | 1 lesson so far, from [Day 3](days/day-003.md) | [Watch](https://www.youtube.com/watch?v=v4F1gFy-hqg) |
 | 4 | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | Turn every agent correction into a deterministic check so the codebase teaches good habits | 2 lessons so far, from [Day 4](days/day-004.md) | [Watch](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
 | 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 2 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
-| 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 1 lesson so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
+| 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 2 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 
@@ -220,12 +221,14 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
 | Deterministic check | A check that gives the same answer every time, like a spell-checker, not a judgment call. | [Day 9](days/day-009.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
+| Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
 | Invariant | Something that must always stay true in a system, like 'a bank balance is never negative'. | [Day 9](days/day-009.md) |
 | Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
 | MCP client | The AI app that connects to MCP servers and uses what they offer. | [Day 10](days/day-010.md) |
 | MCP server | A small program that offers one system's data or actions to AI apps in the MCP format. | [Day 10](days/day-010.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
+| P90 | The 90th percentile: 9 out of 10 runs were this long or shorter. | [Day 12](days/day-012.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |

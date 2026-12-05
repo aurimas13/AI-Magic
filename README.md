@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-12%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-13%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -115,6 +115,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 10 | 2026-12-02 | 🕰️ [MCP: one plug for every tool](days/day-010.md) | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. | Anthropic | [§ Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) | **[Beginner]** |
 | 11 | 2026-12-03 | [Forward pressure, back pressure](days/day-011.md) | Forward pressure starts work automatically; back pressure (agent review, tests, CI, linters) lets agents fix the easy problems first. | Dex Horthy, Factory | [▶ 04:07](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=247s) | **[Medium]** |
 | 12 | 2026-12-04 | [Same harness, longer runs](days/day-012.md) | Pi's core harness barely changed in a year, yet Armin Ronacher's sessions show fewer corrections and P90 runs from about 2.5 to 14+ minutes. | Armin Ronacher, Earendil | [▶ 02:49](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=169s) | **[Medium]** |
+| 13 | 2026-12-05 | 🕰️ [o1 and paying for thinking time](days/day-013.md) | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. | OpenAI | [§ More thinking power for more difficult problems](https://openai.com/index/introducing-chatgpt-pro/) | **[Beginner]** |
 
 # Gallery
 
@@ -125,9 +126,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-010.md"><img src="assets/cards/day-010.png" width="100%" alt="Day 10 · Catch-up · Nov 2024: MCP: one plug for every tool"></a><br><sub><b>Day 10 · 🕰️ Catch-up · Nov 2024 · <a href="days/day-010.md">MCP: one plug for every tool</a></b><br>Like one charger plug that fits every device, so you stop needing a different cable for each one.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-011.md"><img src="assets/cards/day-011.png" width="100%" alt="Day 11: Forward pressure, back pressure"></a><br><sub><b>Day 11 · <a href="days/day-011.md">Forward pressure, back pressure</a></b><br>Like a garden hose: the tap decides when water starts, the nozzle decides what comes out.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-012.md"><img src="assets/cards/day-012.png" width="100%" alt="Day 12: Same harness, longer runs"></a><br><sub><b>Day 12 · <a href="days/day-012.md">Same harness, longer runs</a></b><br>Like the same bicycle going further every month because the rider keeps getting stronger.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-013.md"><img src="assets/cards/day-013.png" width="100%" alt="Day 13 · Catch-up · Dec 2024: o1 and paying for thinking time"></a><br><sub><b>Day 13 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-013.md">o1 and paying for thinking time</a></b><br>Like paying a tutor for extra time to check the hard sums twice before giving you the answer.</sub></td>
 </tr>
 </table>
 
@@ -144,8 +145,9 @@ each from its primary source (the paper, the launch post or the docs). A month f
 |---|---|---|
 | Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
 | Nov 2024 | MCP: one plug for every tool (Anthropic, Model Context Protocol) | [Day 10](days/day-010.md) |
+| Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 
-**Next catch-up:** Saturday 5 December 2026 - o1 and paying for thinking time
+**Next catch-up:** Wednesday 9 December 2026 - Gemini 2.0 and "the agentic era"
 
 # Labs
 
@@ -189,6 +191,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 |---|---|---|---|
 | 1 | Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. ([Day 7](days/day-007-catchup.md)) | [Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku](https://www.anthropic.com/news/3-5-models-and-computer-use) |
 | 2 | Introducing the Model Context Protocol | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. ([Day 10](days/day-010.md)) | [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) |
+| 3 | Introducing ChatGPT Pro | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. ([Day 13](days/day-013.md)) | [Introducing ChatGPT Pro](https://openai.com/index/introducing-chatgpt-pro/) |
 
 # Worthy Publications
 
@@ -212,6 +215,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 
 | **Term** | **Like I'm 5** | **First seen** |
 |---|---|---|
+| 4/4 reliability | A stricter test: the answer counts only if the model gets it right on all four tries. | [Day 13](days/day-013.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
 | Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
@@ -230,6 +234,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | P90 | The 90th percentile: 9 out of 10 runs were this long or shorter. | [Day 12](days/day-012.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
+| Reasoning model | A model that works through a problem step by step before answering, using more compute to do it. | [Day 13](days/day-013.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |

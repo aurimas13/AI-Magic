@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 11 daily, 2 catch-up, 1 lab</p>
+<p align="center"><b>So far:</b> 11 daily, 3 catch-up, 1 lab</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 3 daily, 1 catch-up</summary>
+<summary><b>December 2026</b> · 3 daily, 2 catch-up</summary>
 
 <table>
 <tr>
@@ -50,7 +50,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-012.md"><img src="assets/cards/day-012.png" width="100%" alt="Day 12: Same harness, longer runs"></a><br><sub><b>Day 12 · <a href="days/day-012.md">Same harness, longer runs</a></b><br>Like the same bicycle going further every month because the rider keeps getting stronger.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-013.md"><img src="assets/cards/day-013.png" width="100%" alt="Day 13 · Catch-up · Dec 2024: o1 and paying for thinking time"></a><br><sub><b>Day 13 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-013.md">o1 and paying for thinking time</a></b><br>Like paying a tutor for extra time to check the hard sums twice before giving you the answer.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

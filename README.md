@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-13%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-14%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -116,6 +116,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 11 | 2026-12-03 | [Forward pressure, back pressure](days/day-011.md) | Forward pressure starts work automatically; back pressure (agent review, tests, CI, linters) lets agents fix the easy problems first. | Dex Horthy, Factory | [▶ 04:07](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=247s) | **[Medium]** |
 | 12 | 2026-12-04 | [Same harness, longer runs](days/day-012.md) | Pi's core harness barely changed in a year, yet Armin Ronacher's sessions show fewer corrections and P90 runs from about 2.5 to 14+ minutes. | Armin Ronacher, Earendil | [▶ 02:49](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=169s) | **[Medium]** |
 | 13 | 2026-12-05 | 🕰️ [o1 and paying for thinking time](days/day-013.md) | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. | OpenAI | [§ More thinking power for more difficult problems](https://openai.com/index/introducing-chatgpt-pro/) | **[Beginner]** |
+| 14 | 2026-12-06 | [Probabilistic inside, logic outside](days/day-014.md) | Neurosymbolic AI pairs probabilistic language models with formal logic from ontologies: reasoning inside, constraints outside. | Frank Coyle, UC Berkeley | [▶ 00:00](https://www.youtube.com/watch?v=438fSpJ-FjE&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -126,9 +127,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-011.md"><img src="assets/cards/day-011.png" width="100%" alt="Day 11: Forward pressure, back pressure"></a><br><sub><b>Day 11 · <a href="days/day-011.md">Forward pressure, back pressure</a></b><br>Like a garden hose: the tap decides when water starts, the nozzle decides what comes out.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-012.md"><img src="assets/cards/day-012.png" width="100%" alt="Day 12: Same harness, longer runs"></a><br><sub><b>Day 12 · <a href="days/day-012.md">Same harness, longer runs</a></b><br>Like the same bicycle going further every month because the rider keeps getting stronger.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-013.md"><img src="assets/cards/day-013.png" width="100%" alt="Day 13 · Catch-up · Dec 2024: o1 and paying for thinking time"></a><br><sub><b>Day 13 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-013.md">o1 and paying for thinking time</a></b><br>Like paying a tutor for extra time to check the hard sums twice before giving you the answer.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-014.md"><img src="assets/cards/day-014.png" width="100%" alt="Day 14: Probabilistic inside, logic outside"></a><br><sub><b>Day 14 · <a href="days/day-014.md">Probabilistic inside, logic outside</a></b><br>Like a creative child with a parent's house rules: free to imagine, but the rules decide what is allowed.</sub></td>
 </tr>
 </table>
 
@@ -180,6 +181,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 2 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
+| 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 1 lesson so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
 
 # Worthy Posts and Articles
 
@@ -231,6 +233,8 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
 | MCP client | The AI app that connects to MCP servers and uses what they offer. | [Day 10](days/day-010.md) |
 | MCP server | A small program that offers one system's data or actions to AI apps in the MCP format. | [Day 10](days/day-010.md) |
+| Neurosymbolic AI | A neural model for flexible guessing, plus formal logic rules that check and limit it. | [Day 14](days/day-014.md) |
+| Ontology | An agreed list of the things in a domain, what they are called and how they relate. | [Day 14](days/day-014.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | P90 | The 90th percentile: 9 out of 10 runs were this long or shorter. | [Day 12](days/day-012.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |

@@ -127,9 +127,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-012.md"><img src="assets/cards/day-012.png" width="100%" alt="Day 12: Same harness, longer runs"></a><br><sub><b>Day 12 · <a href="days/day-012.md">Same harness, longer runs</a></b><br>Like the same bicycle going further every month because the rider keeps getting stronger.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-013.md"><img src="assets/cards/day-013.png" width="100%" alt="Day 13 · Catch-up · Dec 2024: o1 and paying for thinking time"></a><br><sub><b>Day 13 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-013.md">o1 and paying for thinking time</a></b><br>Like paying a tutor for extra time to check the hard sums twice before giving you the answer.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-014.md"><img src="assets/cards/day-014.png" width="100%" alt="Day 14: Probabilistic inside, logic outside"></a><br><sub><b>Day 14 · <a href="days/day-014.md">Probabilistic inside, logic outside</a></b><br>Like a creative child with a parent's house rules: free to imagine, but the rules decide what is allowed.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="100%" alt="Lab 2: A 30-line MCP server"></a><br><sub><b>🧪 Lab 2 · <a href="labs/02-30-line-mcp-server/">A 30-line MCP server</a></b><br>Two Python functions become tools any MCP client, such as Claude Code, can call. No API key.<br><code>uv run try_it.py</code></sub></td>
 </tr>
 </table>
 
@@ -161,8 +161,9 @@ lesson from the week visible on your own screen.
 | **Number** | **Card** | **Date** | **Lab** | **What you see** | **Run** | **Level** |
 |---|---|---|---|---|---|---|
 | 1 | <a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="160" alt="Lab 1 card"></a> | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
+| 2 | <a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="160" alt="Lab 2 card"></a> | 2026-12-06 | [A 30-line MCP server](labs/02-30-line-mcp-server/) | Two Python functions become tools any MCP client, such as Claude Code, can call. No API key. | `uv run try_it.py` | **[Beginner]** |
 
-**Next lab:** Sunday 6 December 2026, 18:30 EET - Lab 2: A 30-line MCP server
+**Next lab:** Sunday 13 December 2026, 18:30 EET - Lab 3: Workflow or agent?
 
 # Worthy Talks
 

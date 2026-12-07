@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 12 daily, 3 catch-up, 2 labs</p>
+<p align="center"><b>So far:</b> 13 daily, 3 catch-up, 2 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 4 daily, 2 catch-up, 1 lab</summary>
+<summary><b>December 2026</b> · 5 daily, 2 catch-up, 1 lab</summary>
 
 <table>
 <tr>
@@ -55,7 +55,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="100%" alt="Lab 2: A 30-line MCP server"></a><br><sub><b>🧪 Lab 2 · <a href="labs/02-30-line-mcp-server/">A 30-line MCP server</a></b><br>Two Python functions become tools any MCP client, such as Claude Code, can call. No API key.<br><code>uv run try_it.py</code></sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-015.md"><img src="assets/cards/day-015.png" width="100%" alt="Day 15: The four Rs of agent memory"></a><br><sub><b>Day 15 · <a href="days/day-015.md">The four Rs of agent memory</a></b><br>Like a good notebook: you write things down, use them again, find them when needed and fix what was wrong.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

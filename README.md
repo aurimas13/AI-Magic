@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-14%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-15%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -117,6 +117,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 12 | 2026-12-04 | [Same harness, longer runs](days/day-012.md) | Pi's core harness barely changed in a year, yet Armin Ronacher's sessions show fewer corrections and P90 runs from about 2.5 to 14+ minutes. | Armin Ronacher, Earendil | [▶ 02:49](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=169s) | **[Medium]** |
 | 13 | 2026-12-05 | 🕰️ [o1 and paying for thinking time](days/day-013.md) | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. | OpenAI | [§ More thinking power for more difficult problems](https://openai.com/index/introducing-chatgpt-pro/) | **[Beginner]** |
 | 14 | 2026-12-06 | [Probabilistic inside, logic outside](days/day-014.md) | Neurosymbolic AI pairs probabilistic language models with formal logic from ontologies: reasoning inside, constraints outside. | Frank Coyle, UC Berkeley | [▶ 00:00](https://www.youtube.com/watch?v=438fSpJ-FjE&t=0s) | **[Medium]** |
+| 15 | 2026-12-07 | [The four Rs of agent memory](days/day-015.md) | Agent memory is how an agent retains, reuses, recalls and refines information, split into short- and long-term and four cognitive kinds. | Richmond Alake, Oracle | [▶ 00:00](https://www.youtube.com/watch?v=1_lX0m64-aI&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -127,9 +128,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-013.md"><img src="assets/cards/day-013.png" width="100%" alt="Day 13 · Catch-up · Dec 2024: o1 and paying for thinking time"></a><br><sub><b>Day 13 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-013.md">o1 and paying for thinking time</a></b><br>Like paying a tutor for extra time to check the hard sums twice before giving you the answer.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-014.md"><img src="assets/cards/day-014.png" width="100%" alt="Day 14: Probabilistic inside, logic outside"></a><br><sub><b>Day 14 · <a href="days/day-014.md">Probabilistic inside, logic outside</a></b><br>Like a creative child with a parent's house rules: free to imagine, but the rules decide what is allowed.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="100%" alt="Lab 2: A 30-line MCP server"></a><br><sub><b>🧪 Lab 2 · <a href="labs/02-30-line-mcp-server/">A 30-line MCP server</a></b><br>Two Python functions become tools any MCP client, such as Claude Code, can call. No API key.<br><code>uv run try_it.py</code></sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-015.md"><img src="assets/cards/day-015.png" width="100%" alt="Day 15: The four Rs of agent memory"></a><br><sub><b>Day 15 · <a href="days/day-015.md">The four Rs of agent memory</a></b><br>Like a good notebook: you write things down, use them again, find them when needed and fix what was wrong.</sub></td>
 </tr>
 </table>
 
@@ -183,6 +184,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 | 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 1 lesson so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
+| 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 1 lesson so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
 
 # Worthy Posts and Articles
 
@@ -210,7 +212,9 @@ Papers and technical reports used as sources, each added on the day it is shared
 
 Repositories and tools used as sources, each added on the day it is shared.
 
-<sub><i>Still waiting for its first source. Only [Worthy Talks](#worthy-talks) has started filling so far (from 23 November 2026); this table fills on the day its first source is shared.</i></sub>
+| **Number** | **Title** | **Description** | **Link** |
+|---|---|---|---|
+| 1 | Oracle hedge fund analyst appbook | The demo from Richmond Alake's talk: a governed analyst on an intelligence plane next to a naive one, same model and data ([Day 15](days/day-015.md)) | [Oracle hedge fund analyst appbook](https://github.com/oracle-devrel/oracle-ai-developer-hub/tree/main/apps/appbooks/hedge_fund_analyst) |
 
 # Visual Glossary
 
@@ -228,6 +232,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
 | Deterministic check | A check that gives the same answer every time, like a spell-checker, not a judgment call. | [Day 9](days/day-009.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
+| Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
 | Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
 | Invariant | Something that must always stay true in a system, like 'a bank balance is never negative'. | [Day 9](days/day-009.md) |
@@ -238,6 +243,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Ontology | An agreed list of the things in a domain, what they are called and how they relate. | [Day 14](days/day-014.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | P90 | The 90th percentile: 9 out of 10 runs were this long or shorter. | [Day 12](days/day-012.md) |
+| Procedural memory | Memory of how to do something, like the steps of a workflow. | [Day 15](days/day-015.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Reasoning model | A model that works through a problem step by step before answering, using more compute to do it. | [Day 13](days/day-013.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |

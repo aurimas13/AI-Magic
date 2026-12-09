@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 14 daily, 3 catch-up, 2 labs</p>
+<p align="center"><b>So far:</b> 14 daily, 4 catch-up, 2 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 6 daily, 2 catch-up, 1 lab</summary>
+<summary><b>December 2026</b> · 6 daily, 3 catch-up, 1 lab</summary>
 
 <table>
 <tr>
@@ -57,6 +57,11 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <td width="33%" valign="top" align="center"><a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="100%" alt="Lab 2: A 30-line MCP server"></a><br><sub><b>🧪 Lab 2 · <a href="labs/02-30-line-mcp-server/">A 30-line MCP server</a></b><br>Two Python functions become tools any MCP client, such as Claude Code, can call. No API key.<br><code>uv run try_it.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-015.md"><img src="assets/cards/day-015.png" width="100%" alt="Day 15: The four Rs of agent memory"></a><br><sub><b>Day 15 · <a href="days/day-015.md">The four Rs of agent memory</a></b><br>Like a good notebook: you write things down, use them again, find them when needed and fix what was wrong.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-016.md"><img src="assets/cards/day-016.png" width="100%" alt="Day 16: LLMs don't store facts"></a><br><sub><b>Day 16 · <a href="days/day-016.md">LLMs don't store facts</a></b><br>Like a storyteller who read every book once: they retell from memory, they never look anything up.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

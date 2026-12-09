@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-16%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-17%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -119,6 +119,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 14 | 2026-12-06 | [Probabilistic inside, logic outside](days/day-014.md) | Neurosymbolic AI pairs probabilistic language models with formal logic from ontologies: reasoning inside, constraints outside. | Frank Coyle, UC Berkeley | [▶ 00:00](https://www.youtube.com/watch?v=438fSpJ-FjE&t=0s) | **[Medium]** |
 | 15 | 2026-12-07 | [The four Rs of agent memory](days/day-015.md) | Agent memory is how an agent retains, reuses, recalls and refines information, split into short- and long-term and four cognitive kinds. | Richmond Alake, Oracle | [▶ 00:00](https://www.youtube.com/watch?v=1_lX0m64-aI&t=0s) | **[Medium]** |
 | 16 | 2026-12-08 | [LLMs don't store facts](days/day-016.md) | An LLM is not a database: it works in a latent space of embeddings, so hallucination is part of how it works, not a bug. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
+| 17 | 2026-12-09 | 🕰️ [Gemini 2.0 and "the agentic era"](days/day-017.md) | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. | Google | [§ Unlocking agentic experiences with Gemini 2.0](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) | **[Beginner]** |
 
 # Gallery
 
@@ -129,9 +130,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="100%" alt="Lab 2: A 30-line MCP server"></a><br><sub><b>🧪 Lab 2 · <a href="labs/02-30-line-mcp-server/">A 30-line MCP server</a></b><br>Two Python functions become tools any MCP client, such as Claude Code, can call. No API key.<br><code>uv run try_it.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-015.md"><img src="assets/cards/day-015.png" width="100%" alt="Day 15: The four Rs of agent memory"></a><br><sub><b>Day 15 · <a href="days/day-015.md">The four Rs of agent memory</a></b><br>Like a good notebook: you write things down, use them again, find them when needed and fix what was wrong.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-016.md"><img src="assets/cards/day-016.png" width="100%" alt="Day 16: LLMs don't store facts"></a><br><sub><b>Day 16 · <a href="days/day-016.md">LLMs don't store facts</a></b><br>Like a storyteller who read every book once: they retell from memory, they never look anything up.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
 </tr>
 </table>
 
@@ -148,9 +149,10 @@ each from its primary source (the paper, the launch post or the docs). A month f
 |---|---|---|
 | Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
 | Nov 2024 | MCP: one plug for every tool (Anthropic, Model Context Protocol) | [Day 10](days/day-010.md) |
+| Dec 2024 | Gemini 2.0 and "the agentic era" (Google, Gemini 2.0 Flash) | [Day 17](days/day-017.md) |
 | Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 
-**Next catch-up:** Wednesday 9 December 2026 - Gemini 2.0 and "the agentic era"
+**Next catch-up:** Saturday 12 December 2026 - Models that pretend to agree
 
 # Labs
 
@@ -198,6 +200,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 | 1 | Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku | Anthropic gave Claude a screen, a cursor and a keyboard: the first frontier model offering computer use, in public beta. ([Day 7](days/day-007-catchup.md)) | [Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku](https://www.anthropic.com/news/3-5-models-and-computer-use) |
 | 2 | Introducing the Model Context Protocol | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. ([Day 10](days/day-010.md)) | [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) |
 | 3 | Introducing ChatGPT Pro | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. ([Day 13](days/day-013.md)) | [Introducing ChatGPT Pro](https://openai.com/index/introducing-chatgpt-pro/) |
+| 4 | Introducing Gemini 2.0: our new AI model for the agentic era | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. ([Day 17](days/day-017.md)) | [Introducing Gemini 2.0: our new AI model for the agentic era](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) |
 
 # Worthy Publications
 
@@ -224,6 +227,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | **Term** | **Like I'm 5** | **First seen** |
 |---|---|---|
 | 4/4 reliability | A stricter test: the answer counts only if the model gets it right on all four tries. | [Day 13](days/day-013.md) |
+| Agentic model | A model built to plan several steps and take actions for you, not only to reply. | [Day 17](days/day-017.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
 | Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
@@ -254,6 +258,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |
 | Vibe coding | Letting AI write code you never read or understand. | [Day 3](days/day-003.md) |
+| WebVoyager | A test of how well an agent finishes real tasks on real websites from start to end. | [Day 17](days/day-017.md) |
 
 # How It Works
 

@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-17%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-18%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -120,6 +120,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 15 | 2026-12-07 | [The four Rs of agent memory](days/day-015.md) | Agent memory is how an agent retains, reuses, recalls and refines information, split into short- and long-term and four cognitive kinds. | Richmond Alake, Oracle | [▶ 00:00](https://www.youtube.com/watch?v=1_lX0m64-aI&t=0s) | **[Medium]** |
 | 16 | 2026-12-08 | [LLMs don't store facts](days/day-016.md) | An LLM is not a database: it works in a latent space of embeddings, so hallucination is part of how it works, not a bug. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
 | 17 | 2026-12-09 | 🕰️ [Gemini 2.0 and "the agentic era"](days/day-017.md) | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. | Google | [§ Unlocking agentic experiences with Gemini 2.0](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) | **[Beginner]** |
+| 18 | 2026-12-10 | [A benchmark for growing codebases](days/day-018.md) | SlopCodeBench has models extend a codebase feature after feature over checkpoints; Dex Horthy reports top scores around 16%. | Dex Horthy, Factory | [▶ 06:00](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=360s) | **[Advanced]** |
 
 # Gallery
 
@@ -130,9 +131,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-015.md"><img src="assets/cards/day-015.png" width="100%" alt="Day 15: The four Rs of agent memory"></a><br><sub><b>Day 15 · <a href="days/day-015.md">The four Rs of agent memory</a></b><br>Like a good notebook: you write things down, use them again, find them when needed and fix what was wrong.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-016.md"><img src="assets/cards/day-016.png" width="100%" alt="Day 16: LLMs don't store facts"></a><br><sub><b>Day 16 · <a href="days/day-016.md">LLMs don't store facts</a></b><br>Like a storyteller who read every book once: they retell from memory, they never look anything up.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-018.md"><img src="assets/cards/day-018.png" width="100%" alt="Day 18: A benchmark for growing codebases"></a><br><sub><b>Day 18 · <a href="days/day-018.md">A benchmark for growing codebases</a></b><br>Like judging a LEGO city not by one build, but by whether it still stands after ten more streets.</sub></td>
 </tr>
 </table>
 
@@ -182,7 +183,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 2 | AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI | The bottleneck keeps moving; what stays human is deciding what good means | 1 lesson so far, from [Day 2](days/day-002.md) | [Watch](https://www.youtube.com/watch?v=kspZP5BgkEU) |
 | 3 | "Software Fundamentals Matter More Than Ever" — Matt Pocock | Old software books, new agent problems: shared design, shared language, deep modules | 1 lesson so far, from [Day 3](days/day-003.md) | [Watch](https://www.youtube.com/watch?v=v4F1gFy-hqg) |
 | 4 | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | Turn every agent correction into a deterministic check so the codebase teaches good habits | 2 lessons so far, from [Day 4](days/day-004.md) | [Watch](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
-| 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 2 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
+| 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 3 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 2 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
@@ -235,6 +236,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Canary release | Showing a change to a few users first, like testing the bath water with one toe. | [Day 5](days/day-005.md) |
 | CI | Continuous integration: robots that run the checks every time someone pushes code. | [Day 5](days/day-005.md) |
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
+| Cyclomatic complexity | A count of the paths through a piece of code; more paths means harder to follow and test. | [Day 18](days/day-018.md) |
 | Deterministic check | A check that gives the same answer every time, like a spell-checker, not a judgment call. | [Day 9](days/day-009.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
 | Embedding | A list of numbers that places a word or text as a point in space, so similar meanings sit close together. | [Day 16](days/day-016.md) |
@@ -257,6 +259,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |
+| Unsaturated benchmark | A test where models still score low, so there is plenty of room to show progress. | [Day 18](days/day-018.md) |
 | Vibe coding | Letting AI write code you never read or understand. | [Day 3](days/day-003.md) |
 | WebVoyager | A test of how well an agent finishes real tasks on real websites from start to end. | [Day 17](days/day-017.md) |
 

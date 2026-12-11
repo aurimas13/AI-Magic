@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 15 daily, 4 catch-up, 2 labs</p>
+<p align="center"><b>So far:</b> 16 daily, 4 catch-up, 2 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 7 daily, 3 catch-up, 1 lab</summary>
+<summary><b>December 2026</b> · 8 daily, 3 catch-up, 1 lab</summary>
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-018.md"><img src="assets/cards/day-018.png" width="100%" alt="Day 18: A benchmark for growing codebases"></a><br><sub><b>Day 18 · <a href="days/day-018.md">A benchmark for growing codebases</a></b><br>Like judging a LEGO city not by one build, but by whether it still stands after ten more streets.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-019.md"><img src="assets/cards/day-019.png" width="100%" alt="Day 19: Flat prompts, soaring agent time"></a><br><sub><b>Day 19 · <a href="days/day-019.md">Flat prompts, soaring agent time</a></b><br>You give the same number of instructions every day; the helpers just keep working long after you stop talking.</sub></td>
 </tr>
 </table>
 

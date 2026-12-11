@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-18%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-19%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -121,6 +121,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 16 | 2026-12-08 | [LLMs don't store facts](days/day-016.md) | An LLM is not a database: it works in a latent space of embeddings, so hallucination is part of how it works, not a bug. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
 | 17 | 2026-12-09 | 🕰️ [Gemini 2.0 and "the agentic era"](days/day-017.md) | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. | Google | [§ Unlocking agentic experiences with Gemini 2.0](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) | **[Beginner]** |
 | 18 | 2026-12-10 | [A benchmark for growing codebases](days/day-018.md) | SlopCodeBench has models extend a codebase feature after feature over checkpoints; Dex Horthy reports top scores around 16%. | Dex Horthy, Factory | [▶ 06:00](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=360s) | **[Advanced]** |
+| 19 | 2026-12-11 | [Flat prompts, soaring agent time](days/day-019.md) | Armin Ronacher sends a flat 120-190 prompts a day, but his agents' active time grew from under a working day to many times one. | Armin Ronacher, Earendil | [▶ 05:57](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=357s) | **[Medium]** |
 
 # Gallery
 
@@ -131,9 +132,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-016.md"><img src="assets/cards/day-016.png" width="100%" alt="Day 16: LLMs don't store facts"></a><br><sub><b>Day 16 · <a href="days/day-016.md">LLMs don't store facts</a></b><br>Like a storyteller who read every book once: they retell from memory, they never look anything up.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-018.md"><img src="assets/cards/day-018.png" width="100%" alt="Day 18: A benchmark for growing codebases"></a><br><sub><b>Day 18 · <a href="days/day-018.md">A benchmark for growing codebases</a></b><br>Like judging a LEGO city not by one build, but by whether it still stands after ten more streets.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-019.md"><img src="assets/cards/day-019.png" width="100%" alt="Day 19: Flat prompts, soaring agent time"></a><br><sub><b>Day 19 · <a href="days/day-019.md">Flat prompts, soaring agent time</a></b><br>You give the same number of instructions every day; the helpers just keep working long after you stop talking.</sub></td>
 </tr>
 </table>
 
@@ -184,7 +185,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 3 | "Software Fundamentals Matter More Than Ever" — Matt Pocock | Old software books, new agent problems: shared design, shared language, deep modules | 1 lesson so far, from [Day 3](days/day-003.md) | [Watch](https://www.youtube.com/watch?v=v4F1gFy-hqg) |
 | 4 | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | Turn every agent correction into a deterministic check so the codebase teaches good habits | 2 lessons so far, from [Day 4](days/day-004.md) | [Watch](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
 | 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 3 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
-| 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 2 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
+| 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 3 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 1 lesson so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 | 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 2 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
@@ -228,6 +229,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | **Term** | **Like I'm 5** | **First seen** |
 |---|---|---|
 | 4/4 reliability | A stricter test: the answer counts only if the model gets it right on all four tries. | [Day 13](days/day-013.md) |
+| Active time | How long an agent is actually working on tasks, not waiting for you. | [Day 19](days/day-019.md) |
 | Agentic model | A model built to plan several steps and take actions for you, not only to reply. | [Day 17](days/day-017.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |

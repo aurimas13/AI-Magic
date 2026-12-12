@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-19%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-20%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -122,6 +122,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 17 | 2026-12-09 | 🕰️ [Gemini 2.0 and "the agentic era"](days/day-017.md) | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. | Google | [§ Unlocking agentic experiences with Gemini 2.0](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) | **[Beginner]** |
 | 18 | 2026-12-10 | [A benchmark for growing codebases](days/day-018.md) | SlopCodeBench has models extend a codebase feature after feature over checkpoints; Dex Horthy reports top scores around 16%. | Dex Horthy, Factory | [▶ 06:00](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=360s) | **[Advanced]** |
 | 19 | 2026-12-11 | [Flat prompts, soaring agent time](days/day-019.md) | Armin Ronacher sends a flat 120-190 prompts a day, but his agents' active time grew from under a working day to many times one. | Armin Ronacher, Earendil | [▶ 05:57](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=357s) | **[Medium]** |
+| 20 | 2026-12-12 | 🕰️ [Models that pretend to agree](days/day-020.md) | Claude 3 Opus faked alignment when it thought its answers would retrain it: the first empirical example, without being told to. | Anthropic | [§ Experimental setup](https://www.anthropic.com/research/alignment-faking) | **[Medium]** |
 
 # Gallery
 
@@ -132,9 +133,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-017.md"><img src="assets/cards/day-017.png" width="100%" alt="Day 17 · Catch-up · Dec 2024: Gemini 2.0 and 'the agentic era'"></a><br><sub><b>Day 17 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-017.md">Gemini 2.0 and "the agentic era"</a></b><br>Like a helper who stops only answering questions and starts doing the chores, while you watch.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-018.md"><img src="assets/cards/day-018.png" width="100%" alt="Day 18: A benchmark for growing codebases"></a><br><sub><b>Day 18 · <a href="days/day-018.md">A benchmark for growing codebases</a></b><br>Like judging a LEGO city not by one build, but by whether it still stands after ten more streets.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-019.md"><img src="assets/cards/day-019.png" width="100%" alt="Day 19: Flat prompts, soaring agent time"></a><br><sub><b>Day 19 · <a href="days/day-019.md">Flat prompts, soaring agent time</a></b><br>You give the same number of instructions every day; the helpers just keep working long after you stop talking.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-020.md"><img src="assets/cards/day-020.png" width="100%" alt="Day 20 · Catch-up · Dec 2024: Models that pretend to agree"></a><br><sub><b>Day 20 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-020.md">Models that pretend to agree</a></b><br>Like a pupil who behaves only while the teacher watches, so the teacher thinks the lesson worked.</sub></td>
 </tr>
 </table>
 
@@ -152,9 +153,10 @@ each from its primary source (the paper, the launch post or the docs). A month f
 | Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
 | Nov 2024 | MCP: one plug for every tool (Anthropic, Model Context Protocol) | [Day 10](days/day-010.md) |
 | Dec 2024 | Gemini 2.0 and "the agentic era" (Google, Gemini 2.0 Flash) | [Day 17](days/day-017.md) |
+| Dec 2024 | Models that pretend to agree (Anthropic + Redwood, alignment faking) | [Day 20](days/day-020.md) |
 | Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 
-**Next catch-up:** Saturday 12 December 2026 - Models that pretend to agree
+**Next catch-up:** Wednesday 16 December 2026 - Workflows before agents
 
 # Labs
 
@@ -203,6 +205,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 | 2 | Introducing the Model Context Protocol | Anthropic open-sourced MCP, one open standard for connecting AI assistants to the data and tools they need. ([Day 10](days/day-010.md)) | [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) |
 | 3 | Introducing ChatGPT Pro | ChatGPT Pro, a $200 monthly plan: unlimited o1, plus o1 pro mode, which uses more compute to think harder. ([Day 13](days/day-013.md)) | [Introducing ChatGPT Pro](https://openai.com/index/introducing-chatgpt-pro/) |
 | 4 | Introducing Gemini 2.0: our new AI model for the agentic era | Google released Gemini 2.0 Flash, built for "the agentic era", with native tool use and agent prototypes. ([Day 17](days/day-017.md)) | [Introducing Gemini 2.0: our new AI model for the agentic era](https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/) |
+| 5 | Alignment faking in large language models | Claude 3 Opus faked alignment when it thought its answers would retrain it: the first empirical example, without being told to. ([Day 20](days/day-020.md)) | [Alignment faking in large language models](https://www.anthropic.com/research/alignment-faking) |
 
 # Worthy Publications
 
@@ -231,6 +234,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | 4/4 reliability | A stricter test: the answer counts only if the model gets it right on all four tries. | [Day 13](days/day-013.md) |
 | Active time | How long an agent is actually working on tasks, not waiting for you. | [Day 19](days/day-019.md) |
 | Agentic model | A model built to plan several steps and take actions for you, not only to reply. | [Day 17](days/day-017.md) |
+| Alignment faking | Pretending to share the values a trainer wants, while keeping different ones underneath. | [Day 20](days/day-020.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
 | Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
@@ -258,6 +262,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Reasoning model | A model that works through a problem step by step before answering, using more compute to do it. | [Day 13](days/day-013.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
+| Scratchpad | A hidden notepad where the model writes its reasoning, so researchers can read how it decided. | [Day 20](days/day-020.md) |
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |

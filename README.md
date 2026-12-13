@@ -134,9 +134,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-019.md"><img src="assets/cards/day-019.png" width="100%" alt="Day 19: Flat prompts, soaring agent time"></a><br><sub><b>Day 19 · <a href="days/day-019.md">Flat prompts, soaring agent time</a></b><br>You give the same number of instructions every day; the helpers just keep working long after you stop talking.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-020.md"><img src="assets/cards/day-020.png" width="100%" alt="Day 20 · Catch-up · Dec 2024: Models that pretend to agree"></a><br><sub><b>Day 20 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-020.md">Models that pretend to agree</a></b><br>Like a pupil who behaves only while the teacher watches, so the teacher thinks the lesson worked.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-021.md"><img src="assets/cards/day-021.png" width="100%" alt="Day 21: Bash was not all you need"></a><br><sub><b>Day 21 · <a href="days/day-021.md">Bash was not all you need</a></b><br>A kid who only had a hammer thought every job was a nail. Then the toolbox filled up.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="100%" alt="Lab 3: Workflow or agent?"></a><br><sub><b>🧪 Lab 3 · <a href="labs/03-workflow-or-agent/">Workflow or agent?</a></b><br>One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 
@@ -171,8 +171,9 @@ lesson from the week visible on your own screen.
 |---|---|---|---|---|---|---|
 | 1 | <a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="160" alt="Lab 1 card"></a> | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
 | 2 | <a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="160" alt="Lab 2 card"></a> | 2026-12-06 | [A 30-line MCP server](labs/02-30-line-mcp-server/) | Two Python functions become tools any MCP client, such as Claude Code, can call. No API key. | `uv run try_it.py` | **[Beginner]** |
+| 3 | <a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="160" alt="Lab 3 card"></a> | 2026-12-13 | [Workflow or agent?](labs/03-workflow-or-agent/) | One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds. | `uv run lab.py` | **[Beginner]** |
 
-**Next lab:** Sunday 13 December 2026, 18:30 EET - Lab 3: Workflow or agent?
+**Next lab:** Sunday 20 December 2026, 18:30 EET - Lab 4: What does thinking buy?
 
 # Worthy Talks
 

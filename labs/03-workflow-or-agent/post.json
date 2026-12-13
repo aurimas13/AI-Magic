@@ -1,0 +1,23 @@
+{
+ "title": "Workflow or agent?",
+ "eli5": "A workflow is a recipe card you follow step by step. An agent is a cook you hand the kitchen to.",
+ "theme": "Agents",
+ "level": "Beginner",
+ "run": "uv run lab.py",
+ "what": "One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds.",
+ "visual": {"type": "before_after",
+  "left": {"title": "Workflow", "icon": "📋", "items": ["Your code picks the steps", "Always 2 model calls", "A code gate checks the middle step"]},
+  "right": {"title": "Agent", "icon": "🤖", "items": ["The model picks every step", "Three tools and a short loop", "Tokens grow with every turn"]}},
+ "footer": "uv run lab.py · free with Ollama",
+ "x_body": "One shop question, two designs: a prompt chain your code controls, and an agent loop that picks its own tools. Count the calls and tokens.",
+ "tag": "AIAgents",
+ "li_hook": "Sunday lab 3 for AI Magic: the same task built as a workflow and as an agent, side by side.",
+ "li_para": "On 19 December 2024 Anthropic published Building effective agents, built on one distinction: workflows run LLMs and tools through predefined code paths, while agents direct their own process and tool use. Its advice is to find the simplest solution possible, because agentic systems often trade latency and cost for better task performance. This lab puts both on one small task so you can see that trade.",
+ "li_points": [
+  "Three tiny CSV files for a shop, one question, and two traps in the data",
+  "The workflow: a two-step prompt chain with a plain-code gate in the middle",
+  "The agent: three tools and a loop that stops when the model stops asking",
+  "Plain code marks both answers and prints calls, tokens and seconds"
+ ],
+ "li_changed": "the Anthropic Python SDK now ships a tool runner that runs the same loop for you from decorated Python functions."
+}

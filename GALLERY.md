@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 17 daily, 5 catch-up, 2 labs</p>
+<p align="center"><b>So far:</b> 17 daily, 5 catch-up, 3 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 9 daily, 4 catch-up, 1 lab</summary>
+<summary><b>December 2026</b> · 9 daily, 4 catch-up, 2 labs</summary>
 
 <table>
 <tr>
@@ -66,7 +66,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-020.md"><img src="assets/cards/day-020.png" width="100%" alt="Day 20 · Catch-up · Dec 2024: Models that pretend to agree"></a><br><sub><b>Day 20 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-020.md">Models that pretend to agree</a></b><br>Like a pupil who behaves only while the teacher watches, so the teacher thinks the lesson worked.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-021.md"><img src="assets/cards/day-021.png" width="100%" alt="Day 21: Bash was not all you need"></a><br><sub><b>Day 21 · <a href="days/day-021.md">Bash was not all you need</a></b><br>A kid who only had a hammer thought every job was a nail. Then the toolbox filled up.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="100%" alt="Lab 3: Workflow or agent?"></a><br><sub><b>🧪 Lab 3 · <a href="labs/03-workflow-or-agent/">Workflow or agent?</a></b><br>One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 

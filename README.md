@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-21%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-22%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -124,6 +124,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 19 | 2026-12-11 | [Flat prompts, soaring agent time](days/day-019.md) | Armin Ronacher sends a flat 120-190 prompts a day, but his agents' active time grew from under a working day to many times one. | Armin Ronacher, Earendil | [▶ 05:57](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=357s) | **[Medium]** |
 | 20 | 2026-12-12 | 🕰️ [Models that pretend to agree](days/day-020.md) | Claude 3 Opus faked alignment when it thought its answers would retrain it: the first empirical example, without being told to. | Anthropic | [§ Experimental setup](https://www.anthropic.com/research/alignment-faking) | **[Medium]** |
 | 21 | 2026-12-13 | [Bash was not all you need](days/day-021.md) | Agents were not limited to Bash and CLIs; MCP, code mode, skills and progressive disclosure all arrived. | Thariq Shihipar, Independent | [▶ 01:31](https://www.youtube.com/watch?v=xRJMiaUoD_8&t=91s) | **[Medium]** |
+| 22 | 2026-12-14 | [Helping you vs working alone](days/day-022.md) | Today's AI shines at tasks with a human checking (assistance) and struggles at tasks it must finish alone (automation). | Diogo Almeida, TypeSafe AI | [▶ 02:46](https://www.youtube.com/watch?v=Cyt3LU8TyNc&t=166s) | **[Medium]** |
 
 # Gallery
 
@@ -134,9 +135,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-020.md"><img src="assets/cards/day-020.png" width="100%" alt="Day 20 · Catch-up · Dec 2024: Models that pretend to agree"></a><br><sub><b>Day 20 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-020.md">Models that pretend to agree</a></b><br>Like a pupil who behaves only while the teacher watches, so the teacher thinks the lesson worked.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-021.md"><img src="assets/cards/day-021.png" width="100%" alt="Day 21: Bash was not all you need"></a><br><sub><b>Day 21 · <a href="days/day-021.md">Bash was not all you need</a></b><br>A kid who only had a hammer thought every job was a nail. Then the toolbox filled up.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="100%" alt="Lab 3: Workflow or agent?"></a><br><sub><b>🧪 Lab 3 · <a href="labs/03-workflow-or-agent/">Workflow or agent?</a></b><br>One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds.<br><code>uv run lab.py</code></sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-022.md"><img src="assets/cards/day-022.png" width="100%" alt="Day 22: Helping you vs working alone"></a><br><sub><b>Day 22 · <a href="days/day-022.md">Helping you vs working alone</a></b><br>A helper who suggests answers while you check is easy. A helper you can leave alone and trust is much harder.</sub></td>
 </tr>
 </table>
 
@@ -191,7 +192,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 3 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 3 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 2 lessons so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
-| 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 1 lesson so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
+| 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 2 lessons so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 | 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 2 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
 | 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 1 lesson so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
 
@@ -238,6 +239,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Agentic model | A model built to plan several steps and take actions for you, not only to reply. | [Day 17](days/day-017.md) |
 | Alignment faking | Pretending to share the values a trainer wants, while keeping different ones underneath. | [Day 20](days/day-020.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
+| Automation | The AI does the job end to end and nobody checks each result. | [Day 22](days/day-022.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
 | Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
 | Bottleneck | The slowest step in a line of steps; everything else waits for it, like one narrow door out of a busy room. | [Day 2](days/day-002.md) |
@@ -252,6 +254,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
 | Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
+| Human in the loop | A person checks or approves the AI's work before it counts. | [Day 22](days/day-022.md) |
 | Invariant | Something that must always stay true in a system, like 'a bank balance is never negative'. | [Day 9](days/day-009.md) |
 | Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
 | Latent space | The hidden map of meanings a model works in, where every idea is a point. | [Day 16](days/day-016.md) |

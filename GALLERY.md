@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 18 daily, 5 catch-up, 3 labs</p>
+<p align="center"><b>So far:</b> 19 daily, 6 catch-up, 3 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 10 daily, 4 catch-up, 2 labs</summary>
+<summary><b>December 2026</b> · 11 daily, 5 catch-up, 2 labs</summary>
 
 <table>
 <tr>
@@ -70,8 +70,8 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-022.md"><img src="assets/cards/day-022.png" width="100%" alt="Day 22: Helping you vs working alone"></a><br><sub><b>Day 22 · <a href="days/day-022.md">Helping you vs working alone</a></b><br>A helper who suggests answers while you check is easy. A helper you can leave alone and trust is much harder.</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-023.md"><img src="assets/cards/day-023.png" width="100%" alt="Day 23: Turn every correction into a check"></a><br><sub><b>Day 23 · <a href="days/day-023.md">Turn every correction into a check</a></b><br>Instead of reminding a friend each time not to touch the hot stove, you put a guard on the stove.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-024.md"><img src="assets/cards/day-024.png" width="100%" alt="Day 24 · Catch-up · Dec 2024: Workflows before agents"></a><br><sub><b>Day 24 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-024.md">Workflows before agents</a></b><br>Like using a recipe when you know the dish, and only letting the cook improvise when you do not.</sub></td>
 </tr>
 </table>
 

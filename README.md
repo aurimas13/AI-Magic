@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-25%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-26%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -128,6 +128,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 23 | 2026-12-15 | [Turn every correction into a check](days/day-023.md) | When you correct an agent, encode the fix as a deterministic check instead of another line in agents.md. | Lauren Tan, SpaceXSI | [▶ 00:55](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=55s) | **[Medium]** |
 | 24 | 2026-12-16 | 🕰️ [Workflows before agents](days/day-024.md) | Anthropic's agent guide: workflows follow fixed code paths, agents direct themselves; start with the simplest thing that works. | Anthropic | [§ When (and when not) to use agents](https://www.anthropic.com/research/building-effective-agents) | **[Beginner]** |
 | 25 | 2026-12-17 | [Who takes over when you step out?](days/day-025.md) | Every job a human did in the loop moves to the model, the harness or the environment. | Lydia Hallie, Anthropic | [▶ 01:03](https://www.youtube.com/watch?v=vlfCjWuv4es&t=63s) | **[Medium]** |
+| 26 | 2026-12-18 | [From prompting to automated dev](days/day-026.md) | Most companies are at interactive prompting on laptops; they want automated development for value, cost and governance. | Zach Lloyd, Warp | [▶ 00:00](https://www.youtube.com/watch?v=nKjPBAw_N_0&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -138,9 +139,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-023.md"><img src="assets/cards/day-023.png" width="100%" alt="Day 23: Turn every correction into a check"></a><br><sub><b>Day 23 · <a href="days/day-023.md">Turn every correction into a check</a></b><br>Instead of reminding a friend each time not to touch the hot stove, you put a guard on the stove.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-024.md"><img src="assets/cards/day-024.png" width="100%" alt="Day 24 · Catch-up · Dec 2024: Workflows before agents"></a><br><sub><b>Day 24 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-024.md">Workflows before agents</a></b><br>Like using a recipe when you know the dish, and only letting the cook improvise when you do not.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-025.md"><img src="assets/cards/day-025.png" width="100%" alt="Day 25: Who takes over when you step out?"></a><br><sub><b>Day 25 · <a href="days/day-025.md">Who takes over when you step out?</a></b><br>When the lifeguard leaves the pool, someone else must watch: a fence, a rope, a buddy. Something always takes over.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-026.md"><img src="assets/cards/day-026.png" width="100%" alt="Day 26: From prompting to automated dev"></a><br><sub><b>Day 26 · <a href="days/day-026.md">From prompting to automated dev</a></b><br>Today you push the swing every time. The goal is a swing that keeps going while you watch and steer.</sub></td>
 </tr>
 </table>
 
@@ -199,6 +200,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 2 lessons so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 | 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 2 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
 | 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 1 lesson so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
+| 11 | How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp | A software factory defined in code, measured on your own data | 1 lesson so far, from [Day 26](days/day-026.md) | [Watch](https://www.youtube.com/watch?v=nKjPBAw_N_0) |
 
 # Worthy Posts and Articles
 
@@ -246,6 +248,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | agents.md | A markdown file of instructions that coding agents read for a project. | [Day 23](days/day-023.md) |
 | Alignment faking | Pretending to share the values a trainer wants, while keeping different ones underneath. | [Day 20](days/day-020.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
+| Automated development | Agents doing parts of the software lifecycle without a person starting every step. | [Day 26](days/day-026.md) |
 | Automation | The AI does the job end to end and nobody checks each result. | [Day 22](days/day-022.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
 | Benchmark | A standard test for AI models, like a school exam everyone sits so scores can be compared. | [Day 8](days/day-008.md) |
@@ -262,6 +265,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
 | Human in the loop | A person checks or approves the AI's work before it counts. | [Day 22](days/day-022.md) |
+| Interactive prompting | A person typing instructions to an agent and watching it work. | [Day 26](days/day-026.md) |
 | Invariant | Something that must always stay true in a system, like 'a bank balance is never negative'. | [Day 9](days/day-009.md) |
 | Jagged | Brilliant at some tasks, poor at others that look easier, like a spiky line rather than a smooth one. | [Day 8](days/day-008.md) |
 | Latent space | The hidden map of meanings a model works in, where every idea is a point. | [Day 16](days/day-016.md) |

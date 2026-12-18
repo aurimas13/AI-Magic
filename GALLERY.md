@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 20 daily, 6 catch-up, 3 labs</p>
+<p align="center"><b>So far:</b> 21 daily, 6 catch-up, 3 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 12 daily, 5 catch-up, 2 labs</summary>
+<summary><b>December 2026</b> · 13 daily, 5 catch-up, 2 labs</summary>
 
 <table>
 <tr>
@@ -75,7 +75,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-025.md"><img src="assets/cards/day-025.png" width="100%" alt="Day 25: Who takes over when you step out?"></a><br><sub><b>Day 25 · <a href="days/day-025.md">Who takes over when you step out?</a></b><br>When the lifeguard leaves the pool, someone else must watch: a fence, a rope, a buddy. Something always takes over.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-026.md"><img src="assets/cards/day-026.png" width="100%" alt="Day 26: From prompting to automated dev"></a><br><sub><b>Day 26 · <a href="days/day-026.md">From prompting to automated dev</a></b><br>Today you push the swing every time. The goal is a swing that keeps going while you watch and steer.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

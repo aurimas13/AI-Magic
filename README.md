@@ -141,9 +141,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-026.md"><img src="assets/cards/day-026.png" width="100%" alt="Day 26: From prompting to automated dev"></a><br><sub><b>Day 26 · <a href="days/day-026.md">From prompting to automated dev</a></b><br>Today you push the swing every time. The goal is a swing that keeps going while you watch and steer.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-027.md"><img src="assets/cards/day-027.png" width="100%" alt="Day 27 · Catch-up · Dec 2024: o3 (preview) breaks ARC-AGI"></a><br><sub><b>Day 27 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-027.md">o3 (preview) breaks ARC-AGI</a></b><br>Like a puzzle test most computers failed for years, until one finally solved most of the puzzles.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-028.md"><img src="assets/cards/day-028.png" width="100%" alt="Day 28: Managing agents is managing people"></a><br><sub><b>Day 28 · <a href="days/day-028.md">Managing agents is managing people</a></b><br>Being a good team captain is the same skill whether your team is kids or helper robots.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="100%" alt="Lab 4: What does thinking buy?"></a><br><sub><b>🧪 Lab 4 · <a href="labs/04-what-does-thinking-buy/">What does thinking buy?</a></b><br>Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 
@@ -181,8 +181,9 @@ lesson from the week visible on your own screen.
 | 1 | <a href="labs/01-see-a-model-think/"><img src="assets/cards/lab-01.png" width="160" alt="Lab 1 card"></a> | 2026-11-29 | [See a model think](labs/01-see-a-model-think/) | The same puzzle with thinking off and on: compare the answer, the seconds and the tokens. | `uv run lab.py` | **[Beginner]** |
 | 2 | <a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="160" alt="Lab 2 card"></a> | 2026-12-06 | [A 30-line MCP server](labs/02-30-line-mcp-server/) | Two Python functions become tools any MCP client, such as Claude Code, can call. No API key. | `uv run try_it.py` | **[Beginner]** |
 | 3 | <a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="160" alt="Lab 3 card"></a> | 2026-12-13 | [Workflow or agent?](labs/03-workflow-or-agent/) | One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds. | `uv run lab.py` | **[Beginner]** |
+| 4 | <a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="160" alt="Lab 4 card"></a> | 2026-12-20 | [What does thinking buy?](labs/04-what-does-thinking-buy/) | Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart. | `uv run lab.py` | **[Beginner]** |
 
-**Next lab:** Sunday 20 December 2026, 18:30 EET - Lab 4: What does thinking buy?
+**Next lab:** Sunday 27 December 2026, 18:30 EET - Lab 5: Open weights on your laptop
 
 # Worthy Talks
 

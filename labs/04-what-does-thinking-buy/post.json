@@ -1,0 +1,45 @@
+{
+ "title": "What does thinking buy?",
+ "eli5": "Like giving yourself one minute, five minutes or half an hour for the same homework, then checking what came out right.",
+ "theme": "Reasoning",
+ "level": "Beginner",
+ "run": "uv run lab.py",
+ "what": "Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.",
+ "visual": {
+  "type": "flow",
+  "steps": [
+   {
+    "icon": "🧩",
+    "label": "8 puzzles",
+    "sub": "Exact answers from Python"
+   },
+   {
+    "icon": "🧠",
+    "label": "3 effort levels",
+    "sub": "Low, medium, high: 24 calls"
+   },
+   {
+    "icon": "✅",
+    "label": "Marked by code",
+    "sub": "No model marks another model"
+   },
+   {
+    "icon": "📈",
+    "label": "One chart",
+    "sub": "Accuracy against output tokens"
+   }
+  ]
+ },
+ "footer": "uv run lab.py · free with Ollama",
+ "x_body": "Eight puzzles with exact answers, each asked at effort low, medium and high. One chart: how many more right answers do the extra tokens buy?",
+ "tag": "Reasoning",
+ "li_hook": "Sunday lab 4 for AI Magic: measure what extra thinking actually buys.",
+ "li_para": "On 20 December 2024 the ARC Prize team reported that OpenAI's o3 scored 75.7% on the ARC-AGI-1 semi-private set at about $26 per task, and 87.5% with roughly 172 times as much compute, at about $4,560 per task. The same model got better by spending far more on thinking. This lab measures that trade on your own screen.",
+ "li_points": [
+  "Eight puzzles, from a train timetable to coin combinations, each with an answer plain Python works out",
+  "Each puzzle asked once per effort level, so no model marks another model",
+  "A chart of accuracy against mean output tokens, on a log scale",
+  "The script prints what a Claude run cost; with Ollama it is free"
+ ],
+ "li_changed": "on current Claude models thinking is adaptive, and you steer it with one effort setting, low to max."
+}

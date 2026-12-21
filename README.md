@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-28%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-29%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -131,6 +131,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 26 | 2026-12-18 | [From prompting to automated dev](days/day-026.md) | Most companies are at interactive prompting on laptops; they want automated development for value, cost and governance. | Zach Lloyd, Warp | [▶ 00:00](https://www.youtube.com/watch?v=nKjPBAw_N_0&t=0s) | **[Medium]** |
 | 27 | 2026-12-19 | 🕰️ [o3 (preview) breaks ARC-AGI](days/day-027.md) | o3 (preview) scored 75.7% on ARC-AGI-1, 87.5% with 172x the compute, on a test that took 4 years to go from 0% to 5%. | ARC Prize | [§ OpenAI o3 ARC-AGI Results](https://arcprize.org/blog/oai-o3-pub-breakthrough) | **[Medium]** |
 | 28 | 2026-12-20 | [Managing agents is managing people](days/day-028.md) | A founder who scaled a startup to about 110 people says the lessons of managing people carry straight over to managing agents. | Ryan Carson, Untangle | [▶ 00:52](https://www.youtube.com/watch?v=BTtyguoPvBU&t=52s) | **[Medium]** |
+| 29 | 2026-12-21 | [Out of the trough, for some](days/day-029.md) | McKinsey surveys: most firms saw meagre gains despite using AI, but a top 20-25% now report 2x end-to-end improvements. | Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | [▶ 00:00](https://www.youtube.com/watch?v=21tuT-e4NVo&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -141,9 +142,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-027.md"><img src="assets/cards/day-027.png" width="100%" alt="Day 27 · Catch-up · Dec 2024: o3 (preview) breaks ARC-AGI"></a><br><sub><b>Day 27 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-027.md">o3 (preview) breaks ARC-AGI</a></b><br>Like a puzzle test most computers failed for years, until one finally solved most of the puzzles.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-028.md"><img src="assets/cards/day-028.png" width="100%" alt="Day 28: Managing agents is managing people"></a><br><sub><b>Day 28 · <a href="days/day-028.md">Managing agents is managing people</a></b><br>Being a good team captain is the same skill whether your team is kids or helper robots.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="100%" alt="Lab 4: What does thinking buy?"></a><br><sub><b>🧪 Lab 4 · <a href="labs/04-what-does-thinking-buy/">What does thinking buy?</a></b><br>Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.<br><code>uv run lab.py</code></sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-029.md"><img src="assets/cards/day-029.png" width="100%" alt="Day 29: Out of the trough, for some"></a><br><sub><b>Day 29 · <a href="days/day-029.md">Out of the trough, for some</a></b><br>Everyone bought running shoes. Only the few who changed how they train got twice as fast.</sub></td>
 </tr>
 </table>
 
@@ -206,6 +207,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 1 lesson so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
 | 11 | How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp | A software factory defined in code, measured on your own data | 1 lesson so far, from [Day 26](days/day-026.md) | [Watch](https://www.youtube.com/watch?v=nKjPBAw_N_0) |
 | 12 | How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle | A manager agent, twenty builders, and hiring by screen recording | 1 lesson so far, from [Day 28](days/day-028.md) | [Watch](https://www.youtube.com/watch?v=BTtyguoPvBU) |
+| 13 | What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | Smaller pods, faster loops, and where the bottleneck goes next | 1 lesson so far, from [Day 29](days/day-029.md) | [Watch](https://www.youtube.com/watch?v=21tuT-e4NVo) |
 
 # Worthy Posts and Articles
 
@@ -295,6 +297,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |
 | Test-time compute | Extra computing a model spends while answering, such as trying many attempts. | [Day 27](days/day-027.md) |
+| Trough of disillusionment | The slump after the hype, when a new technology disappoints before it finally pays off. | [Day 29](days/day-029.md) |
 | Unsaturated benchmark | A test where models still score low, so there is plenty of room to show progress. | [Day 18](days/day-018.md) |
 | Vibe coding | Letting AI write code you never read or understand. | [Day 3](days/day-003.md) |
 | WebVoyager | A test of how well an agent finishes real tasks on real websites from start to end. | [Day 17](days/day-017.md) |

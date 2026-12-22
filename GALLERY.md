@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 23 daily, 7 catch-up, 4 labs</p>
+<p align="center"><b>So far:</b> 24 daily, 7 catch-up, 4 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 15 daily, 6 catch-up, 3 labs</summary>
+<summary><b>December 2026</b> · 16 daily, 6 catch-up, 3 labs</summary>
 
 <table>
 <tr>
@@ -82,6 +82,11 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <td width="33%" valign="top" align="center"><a href="days/day-028.md"><img src="assets/cards/day-028.png" width="100%" alt="Day 28: Managing agents is managing people"></a><br><sub><b>Day 28 · <a href="days/day-028.md">Managing agents is managing people</a></b><br>Being a good team captain is the same skill whether your team is kids or helper robots.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="100%" alt="Lab 4: What does thinking buy?"></a><br><sub><b>🧪 Lab 4 · <a href="labs/04-what-does-thinking-buy/">What does thinking buy?</a></b><br>Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.<br><code>uv run lab.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-029.md"><img src="assets/cards/day-029.png" width="100%" alt="Day 29: Out of the trough, for some"></a><br><sub><b>Day 29 · <a href="days/day-029.md">Out of the trough, for some</a></b><br>Everyone bought running shoes. Only the few who changed how they train got twice as fast.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

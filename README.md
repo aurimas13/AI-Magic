@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-29%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-30%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -132,6 +132,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 27 | 2026-12-19 | 🕰️ [o3 (preview) breaks ARC-AGI](days/day-027.md) | o3 (preview) scored 75.7% on ARC-AGI-1, 87.5% with 172x the compute, on a test that took 4 years to go from 0% to 5%. | ARC Prize | [§ OpenAI o3 ARC-AGI Results](https://arcprize.org/blog/oai-o3-pub-breakthrough) | **[Medium]** |
 | 28 | 2026-12-20 | [Managing agents is managing people](days/day-028.md) | A founder who scaled a startup to about 110 people says the lessons of managing people carry straight over to managing agents. | Ryan Carson, Untangle | [▶ 00:52](https://www.youtube.com/watch?v=BTtyguoPvBU&t=52s) | **[Medium]** |
 | 29 | 2026-12-21 | [Out of the trough, for some](days/day-029.md) | McKinsey surveys: most firms saw meagre gains despite using AI, but a top 20-25% now report 2x end-to-end improvements. | Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | [▶ 00:00](https://www.youtube.com/watch?v=21tuT-e4NVo&t=0s) | **[Medium]** |
+| 30 | 2026-12-22 | [You are inside the curve](days/day-030.md) | Cost and quality look like a trade-off, but many apps sit below the frontier because of small misconfigurations. | Lance Martin, Anthropic | [▶ 00:00](https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -142,9 +143,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-028.md"><img src="assets/cards/day-028.png" width="100%" alt="Day 28: Managing agents is managing people"></a><br><sub><b>Day 28 · <a href="days/day-028.md">Managing agents is managing people</a></b><br>Being a good team captain is the same skill whether your team is kids or helper robots.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="100%" alt="Lab 4: What does thinking buy?"></a><br><sub><b>🧪 Lab 4 · <a href="labs/04-what-does-thinking-buy/">What does thinking buy?</a></b><br>Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.<br><code>uv run lab.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-029.md"><img src="assets/cards/day-029.png" width="100%" alt="Day 29: Out of the trough, for some"></a><br><sub><b>Day 29 · <a href="days/day-029.md">Out of the trough, for some</a></b><br>Everyone bought running shoes. Only the few who changed how they train got twice as fast.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
 </tr>
 </table>
 
@@ -208,6 +209,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 11 | How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp | A software factory defined in code, measured on your own data | 1 lesson so far, from [Day 26](days/day-026.md) | [Watch](https://www.youtube.com/watch?v=nKjPBAw_N_0) |
 | 12 | How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle | A manager agent, twenty builders, and hiring by screen recording | 1 lesson so far, from [Day 28](days/day-028.md) | [Watch](https://www.youtube.com/watch?v=BTtyguoPvBU) |
 | 13 | What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | Smaller pods, faster loops, and where the bottleneck goes next | 1 lesson so far, from [Day 29](days/day-029.md) | [Watch](https://www.youtube.com/watch?v=21tuT-e4NVo) |
+| 14 | Your Old Prompts Are Making Claude Worse - Lance Martin, Anthropic | Prompt audits, prompt caching, eval design, hill climbing and effort levels | 1 lesson so far, from [Day 30](days/day-030.md) | [Watch](https://www.youtube.com/watch?v=ys6YQ2yfBpM) |
 
 # Worthy Posts and Articles
 
@@ -287,6 +289,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Ontology | An agreed list of the things in a domain, what they are called and how they relate. | [Day 14](days/day-014.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |
 | P90 | The 90th percentile: 9 out of 10 runs were this long or shorter. | [Day 12](days/day-012.md) |
+| Pareto frontier | The line of best possible trade-offs: you cannot get better on one side without paying on the other. | [Day 30](days/day-030.md) |
 | Procedural memory | Memory of how to do something, like the steps of a workflow. | [Day 15](days/day-015.md) |
 | Progressive disclosure | Showing an agent only a short summary first, loading full details only when needed. | [Day 21](days/day-021.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |

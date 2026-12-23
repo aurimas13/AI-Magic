@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-30%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-31%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -133,6 +133,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 28 | 2026-12-20 | [Managing agents is managing people](days/day-028.md) | A founder who scaled a startup to about 110 people says the lessons of managing people carry straight over to managing agents. | Ryan Carson, Untangle | [▶ 00:52](https://www.youtube.com/watch?v=BTtyguoPvBU&t=52s) | **[Medium]** |
 | 29 | 2026-12-21 | [Out of the trough, for some](days/day-029.md) | McKinsey surveys: most firms saw meagre gains despite using AI, but a top 20-25% now report 2x end-to-end improvements. | Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | [▶ 00:00](https://www.youtube.com/watch?v=21tuT-e4NVo&t=0s) | **[Medium]** |
 | 30 | 2026-12-22 | [You are inside the curve](days/day-030.md) | Cost and quality look like a trade-off, but many apps sit below the frontier because of small misconfigurations. | Lance Martin, Anthropic | [▶ 00:00](https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=0s) | **[Medium]** |
+| 31 | 2026-12-23 | 🕰️ [DeepSeek-V3: frontier on a budget](days/day-031.md) | Open MoE model, 671B parameters with 37B active, comparable to GPT-4o; full training took 2.788M H800 GPU hours. | DeepSeek | [§ 1. Introduction](https://github.com/deepseek-ai/DeepSeek-V3) | **[Medium]** |
 
 # Gallery
 
@@ -143,9 +144,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="100%" alt="Lab 4: What does thinking buy?"></a><br><sub><b>🧪 Lab 4 · <a href="labs/04-what-does-thinking-buy/">What does thinking buy?</a></b><br>Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart.<br><code>uv run lab.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-029.md"><img src="assets/cards/day-029.png" width="100%" alt="Day 29: Out of the trough, for some"></a><br><sub><b>Day 29 · <a href="days/day-029.md">Out of the trough, for some</a></b><br>Everyone bought running shoes. Only the few who changed how they train got twice as fast.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-031.md"><img src="assets/cards/day-031.png" width="100%" alt="Day 31 · Catch-up · Dec 2024: DeepSeek-V3: frontier on a budget"></a><br><sub><b>Day 31 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-031.md">DeepSeek-V3: frontier on a budget</a></b><br>Like a home cook matching a top restaurant's dish with a far smaller grocery bill.</sub></td>
 </tr>
 </table>
 
@@ -162,13 +163,14 @@ each from its primary source (the paper, the launch post or the docs). A month f
 |---|---|---|
 | Oct 2024 | Claude learns to use a computer (Anthropic, computer use beta) | [Day 7](days/day-007-catchup.md) |
 | Nov 2024 | MCP: one plug for every tool (Anthropic, Model Context Protocol) | [Day 10](days/day-010.md) |
+| Dec 2024 | DeepSeek-V3: frontier on a budget (DeepSeek-V3 repo + report) | [Day 31](days/day-031.md) |
 | Dec 2024 | Gemini 2.0 and "the agentic era" (Google, Gemini 2.0 Flash) | [Day 17](days/day-017.md) |
 | Dec 2024 | Models that pretend to agree (Anthropic + Redwood, alignment faking) | [Day 20](days/day-020.md) |
 | Dec 2024 | Workflows before agents (Anthropic, Building effective agents) | [Day 24](days/day-024.md) |
 | Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 | Dec 2024 | o3 (preview) breaks ARC-AGI (ARC Prize, OpenAI o3 results) | [Day 27](days/day-027.md) |
 
-**Next catch-up:** Wednesday 23 December 2026 - DeepSeek-V3: frontier on a budget
+**Next catch-up:** Saturday 26 December 2026 - DeepSeek-R1: reasoning from RL
 
 # Labs
 
@@ -243,7 +245,8 @@ Repositories and tools used as sources, each added on the day it is shared.
 
 | **Number** | **Title** | **Description** | **Link** |
 |---|---|---|---|
-| 1 | Oracle hedge fund analyst appbook | The demo from Richmond Alake's talk: a governed analyst on an intelligence plane next to a naive one, same model and data ([Day 15](days/day-015.md)) | [Oracle hedge fund analyst appbook](https://github.com/oracle-devrel/oracle-ai-developer-hub/tree/main/apps/appbooks/hedge_fund_analyst) |
+| 1 | GitHub - deepseek-ai/DeepSeek-V3 | Open MoE model, 671B parameters with 37B active, comparable to GPT-4o; full training took 2.788M H800 GPU hours. ([Day 31](days/day-031.md)) | [GitHub - deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) |
+| 2 | Oracle hedge fund analyst appbook | The demo from Richmond Alake's talk: a governed analyst on an intelligence plane next to a naive one, same model and data ([Day 15](days/day-015.md)) | [Oracle hedge fund analyst appbook](https://github.com/oracle-devrel/oracle-ai-developer-hub/tree/main/apps/appbooks/hedge_fund_analyst) |
 
 # Visual Glossary
 
@@ -274,6 +277,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
 | Embedding | A list of numbers that places a word or text as a point in space, so similar meanings sit close together. | [Day 16](days/day-016.md) |
 | Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
+| GPU hour | One graphics chip running for one hour, the usual unit for training cost. | [Day 31](days/day-031.md) |
 | Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
 | Human in the loop | A person checks or approves the AI's work before it counts. | [Day 22](days/day-022.md) |
@@ -285,6 +289,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | MCP | Model Context Protocol: a standard way to plug tools and data sources into AI apps. | [Day 21](days/day-021.md) |
 | MCP client | The AI app that connects to MCP servers and uses what they offer. | [Day 10](days/day-010.md) |
 | MCP server | A small program that offers one system's data or actions to AI apps in the MCP format. | [Day 10](days/day-010.md) |
+| Mixture-of-experts (MoE) | A big model split into many expert parts, where only a few wake up for each word. | [Day 31](days/day-031.md) |
 | Neurosymbolic AI | A neural model for flexible guessing, plus formal logic rules that check and limit it. | [Day 14](days/day-014.md) |
 | Ontology | An agreed list of the things in a domain, what they are called and how they relate. | [Day 14](days/day-014.md) |
 | OSWorld | A test of how well an AI can finish real tasks on a real computer desktop. | [Day 7](days/day-007.md) |

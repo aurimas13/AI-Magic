@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-31%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-32%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -134,6 +134,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 29 | 2026-12-21 | [Out of the trough, for some](days/day-029.md) | McKinsey surveys: most firms saw meagre gains despite using AI, but a top 20-25% now report 2x end-to-end improvements. | Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | [▶ 00:00](https://www.youtube.com/watch?v=21tuT-e4NVo&t=0s) | **[Medium]** |
 | 30 | 2026-12-22 | [You are inside the curve](days/day-030.md) | Cost and quality look like a trade-off, but many apps sit below the frontier because of small misconfigurations. | Lance Martin, Anthropic | [▶ 00:00](https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=0s) | **[Medium]** |
 | 31 | 2026-12-23 | 🕰️ [DeepSeek-V3: frontier on a budget](days/day-031.md) | Open MoE model, 671B parameters with 37B active, comparable to GPT-4o; full training took 2.788M H800 GPU hours. | DeepSeek | [§ 1. Introduction](https://github.com/deepseek-ai/DeepSeek-V3) | **[Medium]** |
+| 32 | 2026-12-24 | [Agents that improve their own setup](days/day-032.md) | The self-improvement loop: agents review past work, score it, find failures and propose fixes to their own setup. | Ben Holmes, Warp | [▶ 00:00](https://www.youtube.com/watch?v=pz74r-4dGfQ&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -144,9 +145,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-029.md"><img src="assets/cards/day-029.png" width="100%" alt="Day 29: Out of the trough, for some"></a><br><sub><b>Day 29 · <a href="days/day-029.md">Out of the trough, for some</a></b><br>Everyone bought running shoes. Only the few who changed how they train got twice as fast.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-031.md"><img src="assets/cards/day-031.png" width="100%" alt="Day 31 · Catch-up · Dec 2024: DeepSeek-V3: frontier on a budget"></a><br><sub><b>Day 31 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-031.md">DeepSeek-V3: frontier on a budget</a></b><br>Like a home cook matching a top restaurant's dish with a far smaller grocery bill.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-032.md"><img src="assets/cards/day-032.png" width="100%" alt="Day 32: Agents that improve their own setup"></a><br><sub><b>Day 32 · <a href="days/day-032.md">Agents that improve their own setup</a></b><br>Like a sports team watching last week's match video to plan better moves for the next one.</sub></td>
 </tr>
 </table>
 
@@ -212,6 +213,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 12 | How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle | A manager agent, twenty builders, and hiring by screen recording | 1 lesson so far, from [Day 28](days/day-028.md) | [Watch](https://www.youtube.com/watch?v=BTtyguoPvBU) |
 | 13 | What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | Smaller pods, faster loops, and where the bottleneck goes next | 1 lesson so far, from [Day 29](days/day-029.md) | [Watch](https://www.youtube.com/watch?v=21tuT-e4NVo) |
 | 14 | Your Old Prompts Are Making Claude Worse - Lance Martin, Anthropic | Prompt audits, prompt caching, eval design, hill climbing and effort levels | 1 lesson so far, from [Day 30](days/day-030.md) | [Watch](https://www.youtube.com/watch?v=ys6YQ2yfBpM) |
+| 15 | Your AI Agent Is Hiding Its Mistakes From You - Ben Holmes, Warp | Grade past agent conversations with rubrics and let agents improve their own setup | 1 lesson so far, from [Day 32](days/day-032.md) | [Watch](https://www.youtube.com/watch?v=pz74r-4dGfQ) |
 
 # Worthy Posts and Articles
 
@@ -277,6 +279,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
 | Embedding | A list of numbers that places a word or text as a point in space, so similar meanings sit close together. | [Day 16](days/day-016.md) |
 | Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
+| Factory engineering | Improving the machine that builds the software, instead of the software itself. | [Day 32](days/day-032.md) |
 | GPU hour | One graphics chip running for one hour, the usual unit for training cost. | [Day 31](days/day-031.md) |
 | Harness | The program around a model that gives it tools, reads its replies and runs its actions. | [Day 12](days/day-012.md) |
 | Hill climb | Improve step by step, keeping each change that scores better. | [Day 11](days/day-011.md) |
@@ -301,6 +304,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Reasoning model | A model that works through a problem step by step before answering, using more compute to do it. | [Day 13](days/day-013.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
 | Scratchpad | A hidden notepad where the model writes its reasoning, so researchers can read how it decided. | [Day 20](days/day-020.md) |
+| Self-improving agent | An agent setup that studies its own past runs and proposes changes to its instructions. | [Day 32](days/day-032.md) |
 | Session | One running conversation with a coding agent, with its own task and context. | [Day 1](days/day-001.md) |
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |

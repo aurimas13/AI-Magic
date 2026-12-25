@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-32%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-33%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -135,6 +135,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 30 | 2026-12-22 | [You are inside the curve](days/day-030.md) | Cost and quality look like a trade-off, but many apps sit below the frontier because of small misconfigurations. | Lance Martin, Anthropic | [▶ 00:00](https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=0s) | **[Medium]** |
 | 31 | 2026-12-23 | 🕰️ [DeepSeek-V3: frontier on a budget](days/day-031.md) | Open MoE model, 671B parameters with 37B active, comparable to GPT-4o; full training took 2.788M H800 GPU hours. | DeepSeek | [§ 1. Introduction](https://github.com/deepseek-ai/DeepSeek-V3) | **[Medium]** |
 | 32 | 2026-12-24 | [Agents that improve their own setup](days/day-032.md) | The self-improvement loop: agents review past work, score it, find failures and propose fixes to their own setup. | Ben Holmes, Warp | [▶ 00:00](https://www.youtube.com/watch?v=pz74r-4dGfQ&t=0s) | **[Medium]** |
+| 33 | 2026-12-25 | [What a control plane does](days/day-033.md) | A control plane is the central management for agents: identity, policy and guardrails, orchestration and permissions, and auditing. | Richmond Alake, Oracle | [▶ 01:36](https://www.youtube.com/watch?v=1_lX0m64-aI&t=96s) | **[Medium]** |
 
 # Gallery
 
@@ -145,9 +146,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-031.md"><img src="assets/cards/day-031.png" width="100%" alt="Day 31 · Catch-up · Dec 2024: DeepSeek-V3: frontier on a budget"></a><br><sub><b>Day 31 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-031.md">DeepSeek-V3: frontier on a budget</a></b><br>Like a home cook matching a top restaurant's dish with a far smaller grocery bill.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-032.md"><img src="assets/cards/day-032.png" width="100%" alt="Day 32: Agents that improve their own setup"></a><br><sub><b>Day 32 · <a href="days/day-032.md">Agents that improve their own setup</a></b><br>Like a sports team watching last week's match video to plan better moves for the next one.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-033.md"><img src="assets/cards/day-033.png" width="100%" alt="Day 33: What a control plane does"></a><br><sub><b>Day 33 · <a href="days/day-033.md">What a control plane does</a></b><br>Like a school office: it checks who you are, what you may do, sends you to the right room and keeps the register.</sub></td>
 </tr>
 </table>
 
@@ -208,7 +209,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 2 lessons so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 2 lessons so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
 | 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 2 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
-| 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 1 lesson so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
+| 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 2 lessons so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
 | 11 | How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp | A software factory defined in code, measured on your own data | 1 lesson so far, from [Day 26](days/day-026.md) | [Watch](https://www.youtube.com/watch?v=nKjPBAw_N_0) |
 | 12 | How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle | A manager agent, twenty builders, and hiring by screen recording | 1 lesson so far, from [Day 28](days/day-028.md) | [Watch](https://www.youtube.com/watch?v=BTtyguoPvBU) |
 | 13 | What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey | Smaller pods, faster loops, and where the bottleneck goes next | 1 lesson so far, from [Day 29](days/day-029.md) | [Watch](https://www.youtube.com/watch?v=21tuT-e4NVo) |
@@ -265,6 +266,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Alignment faking | Pretending to share the values a trainer wants, while keeping different ones underneath. | [Day 20](days/day-020.md) |
 | ARC-AGI | A set of grid puzzles that are easy for people but built to be hard for AI to guess. | [Day 27](days/day-027.md) |
 | Atelier | An artist's workshop: the room where the tools live and careful work gets made. | [Day 6](days/day-006.md) |
+| Audit log | A permanent record of who did what and when, used to check behaviour afterwards. | [Day 33](days/day-033.md) |
 | Automated development | Agents doing parts of the software lifecycle without a person starting every step. | [Day 26](days/day-026.md) |
 | Automation | The AI does the job end to end and nobody checks each result. | [Day 22](days/day-022.md) |
 | Back pressure | Checks that push back on work until it is good enough, so problems are caught early. | [Day 11](days/day-011.md) |
@@ -274,6 +276,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | CI | Continuous integration: robots that run the checks every time someone pushes code. | [Day 5](days/day-005.md) |
 | Code mode | Letting the model write code that calls tools, instead of calling each tool directly. | [Day 21](days/day-021.md) |
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
+| Control plane | The central place that decides and records what each agent is allowed to do. | [Day 33](days/day-033.md) |
 | Cyclomatic complexity | A count of the paths through a piece of code; more paths means harder to follow and test. | [Day 18](days/day-018.md) |
 | Deterministic check | A check that gives the same answer every time, like a spell-checker, not a judgment call. | [Day 9](days/day-009.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |

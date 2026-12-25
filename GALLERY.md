@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 25 daily, 8 catch-up, 4 labs</p>
+<p align="center"><b>So far:</b> 26 daily, 8 catch-up, 4 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 17 daily, 7 catch-up, 3 labs</summary>
+<summary><b>December 2026</b> · 18 daily, 7 catch-up, 3 labs</summary>
 
 <table>
 <tr>
@@ -87,6 +87,11 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 <td width="33%" valign="top" align="center"><a href="days/day-030.md"><img src="assets/cards/day-030.png" width="100%" alt="Day 30: You are inside the curve"></a><br><sub><b>Day 30 · <a href="days/day-030.md">You are inside the curve</a></b><br>Like a fast bike with flat tyres: you blame the bike, but pumping the tyres makes it faster and cheaper at once.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-031.md"><img src="assets/cards/day-031.png" width="100%" alt="Day 31 · Catch-up · Dec 2024: DeepSeek-V3: frontier on a budget"></a><br><sub><b>Day 31 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-031.md">DeepSeek-V3: frontier on a budget</a></b><br>Like a home cook matching a top restaurant's dish with a far smaller grocery bill.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-032.md"><img src="assets/cards/day-032.png" width="100%" alt="Day 32: Agents that improve their own setup"></a><br><sub><b>Day 32 · <a href="days/day-032.md">Agents that improve their own setup</a></b><br>Like a sports team watching last week's match video to plan better moves for the next one.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="days/day-033.md"><img src="assets/cards/day-033.png" width="100%" alt="Day 33: What a control plane does"></a><br><sub><b>Day 33 · <a href="days/day-033.md">What a control plane does</a></b><br>Like a school office: it checks who you are, what you may do, sends you to the right room and keeps the register.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

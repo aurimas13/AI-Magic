@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-33%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-34%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -136,6 +136,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 31 | 2026-12-23 | 🕰️ [DeepSeek-V3: frontier on a budget](days/day-031.md) | Open MoE model, 671B parameters with 37B active, comparable to GPT-4o; full training took 2.788M H800 GPU hours. | DeepSeek | [§ 1. Introduction](https://github.com/deepseek-ai/DeepSeek-V3) | **[Medium]** |
 | 32 | 2026-12-24 | [Agents that improve their own setup](days/day-032.md) | The self-improvement loop: agents review past work, score it, find failures and propose fixes to their own setup. | Ben Holmes, Warp | [▶ 00:00](https://www.youtube.com/watch?v=pz74r-4dGfQ&t=0s) | **[Medium]** |
 | 33 | 2026-12-25 | [What a control plane does](days/day-033.md) | A control plane is the central management for agents: identity, policy and guardrails, orchestration and permissions, and auditing. | Richmond Alake, Oracle | [▶ 01:36](https://www.youtube.com/watch?v=1_lX0m64-aI&t=96s) | **[Medium]** |
+| 34 | 2026-12-26 | 🕰️ [DeepSeek-R1: reasoning from RL](days/day-034.md) | An open-weights reasoning model under the MIT licence, trained with large-scale RL (GRPO), on par with OpenAI o1 by its makers' tests. | DeepSeek | [§ DeepSeek-R1 Release](https://api-docs.deepseek.com/news/news250120) | **[Medium]** |
 
 # Gallery
 
@@ -146,9 +147,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-031.md"><img src="assets/cards/day-031.png" width="100%" alt="Day 31 · Catch-up · Dec 2024: DeepSeek-V3: frontier on a budget"></a><br><sub><b>Day 31 · 🕰️ Catch-up · Dec 2024 · <a href="days/day-031.md">DeepSeek-V3: frontier on a budget</a></b><br>Like a home cook matching a top restaurant's dish with a far smaller grocery bill.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-032.md"><img src="assets/cards/day-032.png" width="100%" alt="Day 32: Agents that improve their own setup"></a><br><sub><b>Day 32 · <a href="days/day-032.md">Agents that improve their own setup</a></b><br>Like a sports team watching last week's match video to plan better moves for the next one.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-033.md"><img src="assets/cards/day-033.png" width="100%" alt="Day 33: What a control plane does"></a><br><sub><b>Day 33 · <a href="days/day-033.md">What a control plane does</a></b><br>Like a school office: it checks who you are, what you may do, sends you to the right room and keeps the register.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-034.md"><img src="assets/cards/day-034.png" width="100%" alt="Day 34 · Catch-up · Jan 2025: DeepSeek-R1: reasoning from RL"></a><br><sub><b>Day 34 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-034.md">DeepSeek-R1: reasoning from RL</a></b><br>Like learning chess by playing thousands of games and keeping what wins, not by copying a teacher's notes.</sub></td>
 </tr>
 </table>
 
@@ -171,8 +172,9 @@ each from its primary source (the paper, the launch post or the docs). A month f
 | Dec 2024 | Workflows before agents (Anthropic, Building effective agents) | [Day 24](days/day-024.md) |
 | Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 | Dec 2024 | o3 (preview) breaks ARC-AGI (ARC Prize, OpenAI o3 results) | [Day 27](days/day-027.md) |
+| Jan 2025 | DeepSeek-R1: reasoning from RL (DeepSeek, R1 release) | [Day 34](days/day-034.md) |
 
-**Next catch-up:** Saturday 26 December 2026 - DeepSeek-R1: reasoning from RL
+**Next catch-up:** Wednesday 30 December 2026 - Stargate and the compute race
 
 # Labs
 
@@ -231,6 +233,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 | 5 | Alignment faking in large language models | Claude 3 Opus faked alignment when it thought its answers would retrain it: the first empirical example, without being told to. ([Day 20](days/day-020.md)) | [Alignment faking in large language models](https://www.anthropic.com/research/alignment-faking) |
 | 6 | Building effective agents | Anthropic's agent guide: workflows follow fixed code paths, agents direct themselves; start with the simplest thing that works. ([Day 24](days/day-024.md)) | [Building effective agents](https://www.anthropic.com/research/building-effective-agents) |
 | 7 | OpenAI o3 Breakthrough High Score on ARC-AGI-Pub | o3 (preview) scored 75.7% on ARC-AGI-1, 87.5% with 172x the compute, on a test that took 4 years to go from 0% to 5%. ([Day 27](days/day-027.md)) | [OpenAI o3 Breakthrough High Score on ARC-AGI-Pub](https://arcprize.org/blog/oai-o3-pub-breakthrough) |
+| 8 | DeepSeek-R1 Release | An open-weights reasoning model under the MIT licence, trained with large-scale RL (GRPO), on par with OpenAI o1 by its makers' tests. ([Day 34](days/day-034.md)) | [DeepSeek-R1 Release](https://api-docs.deepseek.com/news/news250120) |
 
 # Worthy Publications
 
@@ -280,6 +283,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Cyclomatic complexity | A count of the paths through a piece of code; more paths means harder to follow and test. | [Day 18](days/day-018.md) |
 | Deterministic check | A check that gives the same answer every time, like a spell-checker, not a judgment call. | [Day 9](days/day-009.md) |
 | Diffusion model | An image generator that starts from noise and gradually turns it into a picture. | [Day 7](days/day-007.md) |
+| Distillation | Teaching a small model by training it on a big model's answers. | [Day 34](days/day-034.md) |
 | Embedding | A list of numbers that places a word or text as a point in space, so similar meanings sit close together. | [Day 16](days/day-016.md) |
 | Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
 | Factory engineering | Improving the machine that builds the software, instead of the software itself. | [Day 32](days/day-032.md) |
@@ -305,6 +309,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Progressive disclosure | Showing an agent only a short summary first, loading full details only when needed. | [Day 21](days/day-021.md) |
 | Pull request (PR) | A proposed change to code that others check before it joins the main project. | [Day 4](days/day-004.md) |
 | Reasoning model | A model that works through a problem step by step before answering, using more compute to do it. | [Day 13](days/day-013.md) |
+| Reinforcement learning (RL) | Training by trial and reward: keep doing what scores well, drop what does not. | [Day 34](days/day-034.md) |
 | Revert | Undoing a change after it shipped because it broke something. | [Day 4](days/day-004.md) |
 | Scratchpad | A hidden notepad where the model writes its reasoning, so researchers can read how it decided. | [Day 20](days/day-020.md) |
 | Self-improving agent | An agent setup that studies its own past runs and proposes changes to its instructions. | [Day 32](days/day-032.md) |

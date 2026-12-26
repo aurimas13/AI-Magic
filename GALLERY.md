@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 26 daily, 8 catch-up, 4 labs</p>
+<p align="center"><b>So far:</b> 26 daily, 9 catch-up, 4 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 18 daily, 7 catch-up, 3 labs</summary>
+<summary><b>December 2026</b> · 18 daily, 8 catch-up, 3 labs</summary>
 
 <table>
 <tr>
@@ -90,7 +90,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-033.md"><img src="assets/cards/day-033.png" width="100%" alt="Day 33: What a control plane does"></a><br><sub><b>Day 33 · <a href="days/day-033.md">What a control plane does</a></b><br>Like a school office: it checks who you are, what you may do, sends you to the right room and keeps the register.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-034.md"><img src="assets/cards/day-034.png" width="100%" alt="Day 34 · Catch-up · Jan 2025: DeepSeek-R1: reasoning from RL"></a><br><sub><b>Day 34 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-034.md">DeepSeek-R1: reasoning from RL</a></b><br>Like learning chess by playing thousands of games and keeping what wins, not by copying a teacher's notes.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

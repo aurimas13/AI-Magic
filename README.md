@@ -148,9 +148,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-033.md"><img src="assets/cards/day-033.png" width="100%" alt="Day 33: What a control plane does"></a><br><sub><b>Day 33 · <a href="days/day-033.md">What a control plane does</a></b><br>Like a school office: it checks who you are, what you may do, sends you to the right room and keeps the register.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-034.md"><img src="assets/cards/day-034.png" width="100%" alt="Day 34 · Catch-up · Jan 2025: DeepSeek-R1: reasoning from RL"></a><br><sub><b>Day 34 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-034.md">DeepSeek-R1: reasoning from RL</a></b><br>Like learning chess by playing thousands of games and keeping what wins, not by copying a teacher's notes.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-035.md"><img src="assets/cards/day-035.png" width="100%" alt="Day 35: What is graph engineering?"></a><br><sub><b>Day 35 · <a href="days/day-035.md">What is graph engineering?</a></b><br>A board game map: squares are jobs to do, arrows say where you go next. The agent follows the map instead of guessing.</sub></td>
+<td width="33%" valign="top" align="center"><a href="labs/05-open-weights-on-your-laptop/"><img src="assets/cards/lab-05.png" width="100%" alt="Lab 5: Open weights on your laptop"></a><br><sub><b>🧪 Lab 5 · <a href="labs/05-open-weights-on-your-laptop/">Open weights on your laptop</a></b><br>Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free.<br><code>uv run lab.py</code></sub></td>
 </tr>
 </table>
 
@@ -191,8 +191,9 @@ lesson from the week visible on your own screen.
 | 2 | <a href="labs/02-30-line-mcp-server/"><img src="assets/cards/lab-02.png" width="160" alt="Lab 2 card"></a> | 2026-12-06 | [A 30-line MCP server](labs/02-30-line-mcp-server/) | Two Python functions become tools any MCP client, such as Claude Code, can call. No API key. | `uv run try_it.py` | **[Beginner]** |
 | 3 | <a href="labs/03-workflow-or-agent/"><img src="assets/cards/lab-03.png" width="160" alt="Lab 3 card"></a> | 2026-12-13 | [Workflow or agent?](labs/03-workflow-or-agent/) | One shop question solved twice: a two-step prompt chain and an agent loop with tools. Compare calls, tokens and seconds. | `uv run lab.py` | **[Beginner]** |
 | 4 | <a href="labs/04-what-does-thinking-buy/"><img src="assets/cards/lab-04.png" width="160" alt="Lab 4 card"></a> | 2026-12-20 | [What does thinking buy?](labs/04-what-does-thinking-buy/) | Eight puzzles with exact answers, asked at effort low, medium and high: accuracy against tokens on one chart. | `uv run lab.py` | **[Beginner]** |
+| 5 | <a href="labs/05-open-weights-on-your-laptop/"><img src="assets/cards/lab-05.png" width="160" alt="Lab 5 card"></a> | 2026-12-27 | [Open weights on your laptop](labs/05-open-weights-on-your-laptop/) | Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free. | `uv run lab.py` | **[Beginner]** |
 
-**Next lab:** Sunday 27 December 2026, 18:30 EET - Lab 5: Open weights on your laptop
+**Next lab:** Sunday 3 January 2027, 18:30 EET - Lab 6: GRPO in about 60 lines of numpy
 
 # Worthy Talks
 

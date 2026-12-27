@@ -1,0 +1,25 @@
+{
+ "title": "Open weights on your laptop",
+ "eli5": "Instead of phoning a clever friend far away, you keep a smaller clever friend in your own room.",
+ "theme": "Open weights",
+ "level": "Beginner",
+ "run": "uv run lab.py",
+ "what": "Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free.",
+ "visual": {"type": "flow", "steps": [
+  {"icon": "📥", "label": "ollama pull", "sub": "qwen3:4b, 2.5 GB"},
+  {"icon": "💭", "label": "Thinking on", "sub": "Streams live, then the answer"},
+  {"icon": "⚡", "label": "Thinking off", "sub": "The same question again"},
+  {"icon": "📊", "label": "The table", "sub": "Load time, tokens per second"}]},
+ "footer": "uv run lab.py · free, no API key",
+ "x_body": "Run a reasoning model on your own machine with Ollama, thinking on then off, and measure load time and tokens per second. Free, no key.",
+ "tag": "OpenWeights",
+ "li_hook": "Sunday lab 5 for AI Magic: run an open-weights reasoning model on your own laptop.",
+ "li_para": "At the end of December 2024 DeepSeek published DeepSeek-V3, and on 20 January 2025 came DeepSeek-R1, a reasoning model under the MIT licence, with six smaller distilled models from 1.5B to 70B parameters. For the first time a strong reasoning model's weights were free to download, and the small ones fit on a laptop. This lab runs one.",
+ "li_points": [
+  "One ollama pull, then the script talks to Ollama's local API with the standard library only",
+  "The thinking streams live, then the answer, then the same question with thinking off",
+  "A table of seconds, load time, output tokens and tokens per second",
+  "Try the 1.1 GB deepseek-r1:1.5b, then turn off the Wi-Fi: it still works"
+ ],
+ "li_changed": "since May 2025 Ollama separates a reasoning model's thinking from its answer, and its think setting takes true, false or a named level."
+}

@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-35%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-36%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -138,6 +138,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 33 | 2026-12-25 | [What a control plane does](days/day-033.md) | A control plane is the central management for agents: identity, policy and guardrails, orchestration and permissions, and auditing. | Richmond Alake, Oracle | [▶ 01:36](https://www.youtube.com/watch?v=1_lX0m64-aI&t=96s) | **[Medium]** |
 | 34 | 2026-12-26 | 🕰️ [DeepSeek-R1: reasoning from RL](days/day-034.md) | An open-weights reasoning model under the MIT licence, trained with large-scale RL (GRPO), on par with OpenAI o1 by its makers' tests. | DeepSeek | [§ DeepSeek-R1 Release](https://api-docs.deepseek.com/news/news250120) | **[Medium]** |
 | 35 | 2026-12-27 | [What is graph engineering?](days/day-035.md) | Graph engineering designs agent work as an explicit graph: nodes do the work, edges route state between them. | Zachary Blumenfeld, Neo4j | [▶ 00:00](https://www.youtube.com/watch?v=g_NgCLTibiM&t=0s) | **[Medium]** |
+| 36 | 2026-12-28 | [Loops turn a model into an agent](days/day-036.md) | Sequence, conditionals and loops are enough to compute anything; giving an LLM control of a loop is why agents feel powerful. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
 
 # Gallery
 
@@ -148,9 +149,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-034.md"><img src="assets/cards/day-034.png" width="100%" alt="Day 34 · Catch-up · Jan 2025: DeepSeek-R1: reasoning from RL"></a><br><sub><b>Day 34 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-034.md">DeepSeek-R1: reasoning from RL</a></b><br>Like learning chess by playing thousands of games and keeping what wins, not by copying a teacher's notes.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-035.md"><img src="assets/cards/day-035.png" width="100%" alt="Day 35: What is graph engineering?"></a><br><sub><b>Day 35 · <a href="days/day-035.md">What is graph engineering?</a></b><br>A board game map: squares are jobs to do, arrows say where you go next. The agent follows the map instead of guessing.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/05-open-weights-on-your-laptop/"><img src="assets/cards/lab-05.png" width="100%" alt="Lab 5: Open weights on your laptop"></a><br><sub><b>🧪 Lab 5 · <a href="labs/05-open-weights-on-your-laptop/">Open weights on your laptop</a></b><br>Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free.<br><code>uv run lab.py</code></sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-036.md"><img src="assets/cards/day-036.png" width="100%" alt="Day 36: Loops turn a model into an agent"></a><br><sub><b>Day 36 · <a href="days/day-036.md">Loops turn a model into an agent</a></b><br>Like a recipe that says 'stir until smooth': repeating a step until it is done is what makes it powerful.</sub></td>
 </tr>
 </table>
 
@@ -212,7 +213,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 3 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 2 lessons so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 2 lessons so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
-| 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 2 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
+| 9 | Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley | Neurosymbolic AI: agent loops checked by ontologies, knowledge graphs, hooks and SHACL | 3 lessons so far, from [Day 14](days/day-014.md) | [Watch](https://www.youtube.com/watch?v=438fSpJ-FjE) |
 | 10 | Everyone Has the Same AI Models. Here's What Sets Agents Apart - Richmond Alake, Oracle | The intelligence plane: knowledge, memory, governance and continual learning on top of the control plane | 2 lessons so far, from [Day 15](days/day-015.md) | [Watch](https://www.youtube.com/watch?v=1_lX0m64-aI) |
 | 11 | How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp | A software factory defined in code, measured on your own data | 1 lesson so far, from [Day 26](days/day-026.md) | [Watch](https://www.youtube.com/watch?v=nKjPBAw_N_0) |
 | 12 | How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle | A manager agent, twenty builders, and hiring by screen recording | 1 lesson so far, from [Day 28](days/day-028.md) | [Watch](https://www.youtube.com/watch?v=BTtyguoPvBU) |
@@ -321,8 +322,10 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Software entropy | The natural slide of a codebase into mess when every change ignores the bigger design. | [Day 3](days/day-003.md) |
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |
 | State machine | A system that is always in one named state and moves between states by rules. | [Day 35](days/day-035.md) |
+| Structured program theorem | Böhm and Jacopini's result: sequence, choice and repetition are enough to write any program. | [Day 36](days/day-036.md) |
 | Test-time compute | Extra computing a model spends while answering, such as trying many attempts. | [Day 27](days/day-027.md) |
 | Trough of disillusionment | The slump after the hype, when a new technology disappoints before it finally pays off. | [Day 29](days/day-029.md) |
+| Turing computable | Anything a computer can work out in principle, given enough time and memory. | [Day 36](days/day-036.md) |
 | Unsaturated benchmark | A test where models still score low, so there is plenty of room to show progress. | [Day 18](days/day-018.md) |
 | Vibe coding | Letting AI write code you never read or understand. | [Day 3](days/day-003.md) |
 | WebVoyager | A test of how well an agent finishes real tasks on real websites from start to end. | [Day 17](days/day-017.md) |

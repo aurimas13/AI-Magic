@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 27 daily, 9 catch-up, 5 labs</p>
+<p align="center"><b>So far:</b> 28 daily, 9 catch-up, 5 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 19 daily, 8 catch-up, 4 labs</summary>
+<summary><b>December 2026</b> · 20 daily, 8 catch-up, 4 labs</summary>
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="labs/05-open-weights-on-your-laptop/"><img src="assets/cards/lab-05.png" width="100%" alt="Lab 5: Open weights on your laptop"></a><br><sub><b>🧪 Lab 5 · <a href="labs/05-open-weights-on-your-laptop/">Open weights on your laptop</a></b><br>Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free.<br><code>uv run lab.py</code></sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-036.md"><img src="assets/cards/day-036.png" width="100%" alt="Day 36: Loops turn a model into an agent"></a><br><sub><b>Day 36 · <a href="days/day-036.md">Loops turn a model into an agent</a></b><br>Like a recipe that says 'stir until smooth': repeating a step until it is done is what makes it powerful.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

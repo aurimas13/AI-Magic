@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-36%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-37%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -139,6 +139,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 34 | 2026-12-26 | 🕰️ [DeepSeek-R1: reasoning from RL](days/day-034.md) | An open-weights reasoning model under the MIT licence, trained with large-scale RL (GRPO), on par with OpenAI o1 by its makers' tests. | DeepSeek | [§ DeepSeek-R1 Release](https://api-docs.deepseek.com/news/news250120) | **[Medium]** |
 | 35 | 2026-12-27 | [What is graph engineering?](days/day-035.md) | Graph engineering designs agent work as an explicit graph: nodes do the work, edges route state between them. | Zachary Blumenfeld, Neo4j | [▶ 00:00](https://www.youtube.com/watch?v=g_NgCLTibiM&t=0s) | **[Medium]** |
 | 36 | 2026-12-28 | [Loops turn a model into an agent](days/day-036.md) | Sequence, conditionals and loops are enough to compute anything; giving an LLM control of a loop is why agents feel powerful. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
+| 37 | 2026-12-29 | [8x more code, 30% faster shipping](days/day-037.md) | Developers using autonomous coding agents write 741% more code but ship only about 30% faster, because the output gets stuck downstream. | Laurie Voss, Arize AI | [▶ 03:04](https://www.youtube.com/watch?v=kspZP5BgkEU&t=184s) | **[Medium]** |
 
 # Gallery
 
@@ -149,9 +150,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-035.md"><img src="assets/cards/day-035.png" width="100%" alt="Day 35: What is graph engineering?"></a><br><sub><b>Day 35 · <a href="days/day-035.md">What is graph engineering?</a></b><br>A board game map: squares are jobs to do, arrows say where you go next. The agent follows the map instead of guessing.</sub></td>
 <td width="33%" valign="top" align="center"><a href="labs/05-open-weights-on-your-laptop/"><img src="assets/cards/lab-05.png" width="100%" alt="Lab 5: Open weights on your laptop"></a><br><sub><b>🧪 Lab 5 · <a href="labs/05-open-weights-on-your-laptop/">Open weights on your laptop</a></b><br>Run a reasoning model locally with Ollama, thinking on then off, and measure load time and tokens per second. Free.<br><code>uv run lab.py</code></sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-036.md"><img src="assets/cards/day-036.png" width="100%" alt="Day 36: Loops turn a model into an agent"></a><br><sub><b>Day 36 · <a href="days/day-036.md">Loops turn a model into an agent</a></b><br>Like a recipe that says 'stir until smooth': repeating a step until it is done is what makes it powerful.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-037.md"><img src="assets/cards/day-037.png" width="100%" alt="Day 37: 8x more code, 30% faster shipping"></a><br><sub><b>Day 37 · <a href="days/day-037.md">8x more code, 30% faster shipping</a></b><br>Baking eight times more cakes does not help if the oven still fits one tray.</sub></td>
 </tr>
 </table>
 
@@ -206,7 +207,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | **Number** | **Title** | **Description** | **Lessons** | **Link** |
 |---|---|---|---|---|
 | 1 | Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic | How the human steps out of the loop: model steers, auto mode approves, harness and environment enforce | 2 lessons so far, from [Day 1](days/day-001.md) | [Watch](https://www.youtube.com/watch?v=vlfCjWuv4es) |
-| 2 | AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI | The bottleneck keeps moving; what stays human is deciding what good means | 1 lesson so far, from [Day 2](days/day-002.md) | [Watch](https://www.youtube.com/watch?v=kspZP5BgkEU) |
+| 2 | AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI | The bottleneck keeps moving; what stays human is deciding what good means | 2 lessons so far, from [Day 2](days/day-002.md) | [Watch](https://www.youtube.com/watch?v=kspZP5BgkEU) |
 | 3 | "Software Fundamentals Matter More Than Ever" — Matt Pocock | Old software books, new agent problems: shared design, shared language, deep modules | 1 lesson so far, from [Day 3](days/day-003.md) | [Watch](https://www.youtube.com/watch?v=v4F1gFy-hqg) |
 | 4 | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | Turn every agent correction into a deterministic check so the codebase teaches good habits | 3 lessons so far, from [Day 4](days/day-004.md) | [Watch](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
 | 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 3 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
@@ -324,6 +325,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | State machine | A system that is always in one named state and moves between states by rules. | [Day 35](days/day-035.md) |
 | Structured program theorem | Böhm and Jacopini's result: sequence, choice and repetition are enough to write any program. | [Day 36](days/day-036.md) |
 | Test-time compute | Extra computing a model spends while answering, such as trying many attempts. | [Day 27](days/day-027.md) |
+| Throughput | How much finished work comes out the end of a process per day, not how much starts. | [Day 37](days/day-037.md) |
 | Trough of disillusionment | The slump after the hype, when a new technology disappoints before it finally pays off. | [Day 29](days/day-029.md) |
 | Turing computable | Anything a computer can work out in principle, given enough time and memory. | [Day 36](days/day-036.md) |
 | Unsaturated benchmark | A test where models still score low, so there is plenty of room to show progress. | [Day 18](days/day-018.md) |

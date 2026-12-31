@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 29 daily, 10 catch-up, 5 labs</p>
+<p align="center"><b>So far:</b> 30 daily, 10 catch-up, 5 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -40,7 +40,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>December 2026</b> · 21 daily, 9 catch-up, 4 labs</summary>
+<summary><b>December 2026</b> · 22 daily, 9 catch-up, 4 labs</summary>
 
 <table>
 <tr>
@@ -100,7 +100,7 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-038.md"><img src="assets/cards/day-038.png" width="100%" alt="Day 38 · Catch-up · Jan 2025: Stargate and the compute race"></a><br><sub><b>Day 38 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-038.md">Stargate and the compute race</a></b><br>Like a town agreeing to build giant power stations before anyone has bought the new kettles.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-039.md"><img src="assets/cards/day-039.png" width="100%" alt="Day 39: Prompt, context, then harness"></a><br><sub><b>Day 39 · <a href="days/day-039.md">Prompt, context, then harness</a></b><br>First you learn to ask nicely, then to pack the right lunchbox, then to build the whole kitchen.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

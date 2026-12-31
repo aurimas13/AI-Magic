@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-38%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-39%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -141,6 +141,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 36 | 2026-12-28 | [Loops turn a model into an agent](days/day-036.md) | Sequence, conditionals and loops are enough to compute anything; giving an LLM control of a loop is why agents feel powerful. | Frank Coyle, UC Berkeley | [▶ 04:40](https://www.youtube.com/watch?v=438fSpJ-FjE&t=280s) | **[Medium]** |
 | 37 | 2026-12-29 | [8x more code, 30% faster shipping](days/day-037.md) | Developers using autonomous coding agents write 741% more code but ship only about 30% faster, because the output gets stuck downstream. | Laurie Voss, Arize AI | [▶ 03:04](https://www.youtube.com/watch?v=kspZP5BgkEU&t=184s) | **[Medium]** |
 | 38 | 2026-12-30 | 🕰️ [Stargate and the compute race](days/day-038.md) | A new company to invest $500B over four years in AI infrastructure for OpenAI in the US, with $100B deployed at once. | OpenAI | [§ Announcing The Stargate Project](https://openai.com/index/announcing-the-stargate-project/) | **[Beginner]** |
+| 39 | 2026-12-31 | [Prompt, context, then harness](days/day-039.md) | How the job title moved from prompt engineer (2023) to context engineer (mid-2025) to harness engineer (this year). | Jediah Katz, SpaceXAI | [▶ 00:00](https://www.youtube.com/watch?v=7Y4sbZgBdnc&t=0s) | **[Medium]** |
 
 # Gallery
 
@@ -151,9 +152,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-036.md"><img src="assets/cards/day-036.png" width="100%" alt="Day 36: Loops turn a model into an agent"></a><br><sub><b>Day 36 · <a href="days/day-036.md">Loops turn a model into an agent</a></b><br>Like a recipe that says 'stir until smooth': repeating a step until it is done is what makes it powerful.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-037.md"><img src="assets/cards/day-037.png" width="100%" alt="Day 37: 8x more code, 30% faster shipping"></a><br><sub><b>Day 37 · <a href="days/day-037.md">8x more code, 30% faster shipping</a></b><br>Baking eight times more cakes does not help if the oven still fits one tray.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-038.md"><img src="assets/cards/day-038.png" width="100%" alt="Day 38 · Catch-up · Jan 2025: Stargate and the compute race"></a><br><sub><b>Day 38 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-038.md">Stargate and the compute race</a></b><br>Like a town agreeing to build giant power stations before anyone has bought the new kettles.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-039.md"><img src="assets/cards/day-039.png" width="100%" alt="Day 39: Prompt, context, then harness"></a><br><sub><b>Day 39 · <a href="days/day-039.md">Prompt, context, then harness</a></b><br>First you learn to ask nicely, then to pack the right lunchbox, then to build the whole kitchen.</sub></td>
 </tr>
 </table>
 
@@ -224,6 +225,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 14 | Your Old Prompts Are Making Claude Worse - Lance Martin, Anthropic | Prompt audits, prompt caching, eval design, hill climbing and effort levels | 1 lesson so far, from [Day 30](days/day-030.md) | [Watch](https://www.youtube.com/watch?v=ys6YQ2yfBpM) |
 | 15 | Your AI Agent Is Hiding Its Mistakes From You - Ben Holmes, Warp | Grade past agent conversations with rubrics and let agents improve their own setup | 1 lesson so far, from [Day 32](days/day-032.md) | [Watch](https://www.youtube.com/watch?v=pz74r-4dGfQ) |
 | 16 | Make Your AI Agents Predictable With Graph Engineering - Zachary Blumenfeld, Neo4j | Design agent work as explicit graphs, and compile skills into graphs | 1 lesson so far, from [Day 35](days/day-035.md) | [Watch](https://www.youtube.com/watch?v=g_NgCLTibiM) |
+| 17 | Is the Agent Harness Dead? — Jediah Katz, SpaceXAI | Why smarter models absorb harness tricks, and what the harness still owns | 1 lesson so far, from [Day 39](days/day-039.md) | [Watch](https://www.youtube.com/watch?v=7Y4sbZgBdnc) |
 
 # Worthy Posts and Articles
 
@@ -271,6 +273,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | 4/4 reliability | A stricter test: the answer counts only if the model gets it right on all four tries. | [Day 13](days/day-013.md) |
 | Active time | How long an agent is actually working on tasks, not waiting for you. | [Day 19](days/day-019.md) |
 | Agent | An AI that decides its own next step and tool, in a loop, until the task is done. | [Day 24](days/day-024.md) |
+| Agent harness | Everything wrapped around a model so it can act: tools, memory, where it runs, how it is steered. | [Day 39](days/day-039.md) |
 | Agent session | One running conversation with a coding agent, working on one task. | [Day 28](days/day-028.md) |
 | Agentic model | A model built to plan several steps and take actions for you, not only to reply. | [Day 17](days/day-017.md) |
 | agents.md | A markdown file of instructions that coding agents read for a project. | [Day 23](days/day-023.md) |
@@ -288,6 +291,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Code mode | Letting the model write code that calls tools, instead of calling each tool directly. | [Day 21](days/day-021.md) |
 | Compute | The computing power (chips running for hours) used to train and run AI models. | [Day 38](days/day-038.md) |
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
+| Context engineering | Choosing exactly what the model gets to read before it answers, assembled by code, not by hand. | [Day 39](days/day-039.md) |
 | Control plane | The central place that decides and records what each agent is allowed to do. | [Day 33](days/day-033.md) |
 | Cyclomatic complexity | A count of the paths through a piece of code; more paths means harder to follow and test. | [Day 18](days/day-018.md) |
 | Data centre | A building full of computers, power and cooling that runs online services and AI. | [Day 38](days/day-038.md) |

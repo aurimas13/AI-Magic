@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-39%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-40%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -142,6 +142,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 37 | 2026-12-29 | [8x more code, 30% faster shipping](days/day-037.md) | Developers using autonomous coding agents write 741% more code but ship only about 30% faster, because the output gets stuck downstream. | Laurie Voss, Arize AI | [▶ 03:04](https://www.youtube.com/watch?v=kspZP5BgkEU&t=184s) | **[Medium]** |
 | 38 | 2026-12-30 | 🕰️ [Stargate and the compute race](days/day-038.md) | A new company to invest $500B over four years in AI infrastructure for OpenAI in the US, with $100B deployed at once. | OpenAI | [§ Announcing The Stargate Project](https://openai.com/index/announcing-the-stargate-project/) | **[Beginner]** |
 | 39 | 2026-12-31 | [Prompt, context, then harness](days/day-039.md) | How the job title moved from prompt engineer (2023) to context engineer (mid-2025) to harness engineer (this year). | Jediah Katz, SpaceXAI | [▶ 00:00](https://www.youtube.com/watch?v=7Y4sbZgBdnc&t=0s) | **[Medium]** |
+| 40 | 2027-01-01 | [Newer models, older Python](days/day-040.md) | Dex Horthy reports slop patterns growing in newer models, such as %-format strings returning where f-strings were the default. | Dex Horthy, Factory | [▶ 08:46](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=526s) | **[Medium]** |
 
 # Gallery
 
@@ -152,9 +153,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-037.md"><img src="assets/cards/day-037.png" width="100%" alt="Day 37: 8x more code, 30% faster shipping"></a><br><sub><b>Day 37 · <a href="days/day-037.md">8x more code, 30% faster shipping</a></b><br>Baking eight times more cakes does not help if the oven still fits one tray.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-038.md"><img src="assets/cards/day-038.png" width="100%" alt="Day 38 · Catch-up · Jan 2025: Stargate and the compute race"></a><br><sub><b>Day 38 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-038.md">Stargate and the compute race</a></b><br>Like a town agreeing to build giant power stations before anyone has bought the new kettles.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-039.md"><img src="assets/cards/day-039.png" width="100%" alt="Day 39: Prompt, context, then harness"></a><br><sub><b>Day 39 · <a href="days/day-039.md">Prompt, context, then harness</a></b><br>First you learn to ask nicely, then to pack the right lunchbox, then to build the whole kitchen.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-040.md"><img src="assets/cards/day-040.png" width="100%" alt="Day 40: Newer models, older Python"></a><br><sub><b>Day 40 · <a href="days/day-040.md">Newer models, older Python</a></b><br>Like a child learning new words who starts spelling old ones the way great-grandma did.</sub></td>
 </tr>
 </table>
 
@@ -213,7 +214,7 @@ broken into many separate lessons, spread across the calendar so consecutive day
 | 2 | AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI | The bottleneck keeps moving; what stays human is deciding what good means | 2 lessons so far, from [Day 2](days/day-002.md) | [Watch](https://www.youtube.com/watch?v=kspZP5BgkEU) |
 | 3 | "Software Fundamentals Matter More Than Ever" — Matt Pocock | Old software books, new agent problems: shared design, shared language, deep modules | 1 lesson so far, from [Day 3](days/day-003.md) | [Watch](https://www.youtube.com/watch?v=v4F1gFy-hqg) |
 | 4 | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | Turn every agent correction into a deterministic check so the codebase teaches good habits | 3 lessons so far, from [Day 4](days/day-004.md) | [Watch](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
-| 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 3 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
+| 5 | 12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory | Forward and back pressure, planning by expected pain, and the anti-slop manifesto | 4 lessons so far, from [Day 5](days/day-005.md) | [Watch](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
 | 6 | Build the Workshop Before the Software Factory — Armin Ronacher, Earendil | Use agents for more ambitious, higher-quality software, paced by human attention | 3 lessons so far, from [Day 6](days/day-006.md) | [Watch](https://www.youtube.com/watch?v=JNexz3Tbiu8) |
 | 7 | The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent | Models can work the way we want; keep a human-readable layer you actually understand | 2 lessons so far, from [Day 7](days/day-007.md) | [Watch](https://www.youtube.com/watch?v=xRJMiaUoD_8) |
 | 8 | "Where is all the automation?" — Diogo Almeida, TypeSafe AI | Assistance versus automation, and why doing the right task beats bigger models | 2 lessons so far, from [Day 8](days/day-008.md) | [Watch](https://www.youtube.com/watch?v=Cyt3LU8TyNc) |
@@ -300,6 +301,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Distillation | Teaching a small model by training it on a big model's answers. | [Day 34](days/day-034.md) |
 | Embedding | A list of numbers that places a word or text as a point in space, so similar meanings sit close together. | [Day 16](days/day-016.md) |
 | Episodic memory | Memory of specific past events, like what happened in yesterday's conversation. | [Day 15](days/day-015.md) |
+| f-string | Python's modern way to put values inside text, written f"Hello {name}". | [Day 40](days/day-040.md) |
 | Factory engineering | Improving the machine that builds the software, instead of the software itself. | [Day 32](days/day-032.md) |
 | GPU hour | One graphics chip running for one hour, the usual unit for training cost. | [Day 31](days/day-031.md) |
 | Graph | Dots (nodes) joined by lines (edges), used to show how things connect. | [Day 35](days/day-035.md) |

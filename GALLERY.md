@@ -7,7 +7,7 @@ Bluesky, Threads and LinkedIn under <b>#AIMagic</b>. Three kinds sit on one time
 the 🕰️ <b>catch-up</b> on what AI did from October 2024 to December 2025, and the 🧪 <b>lab</b> you can run yourself.
 A lesson card opens its note, with the source and the full lesson; a lab card opens the lab's code.</p>
 
-<p align="center"><b>So far:</b> 31 daily, 10 catch-up, 5 labs</p>
+<p align="center"><b>So far:</b> 31 daily, 11 catch-up, 5 labs</p>
 
 <p align="center"><a href="README.md">← Back to the README</a> · <a href="README.md#daily-magic">Daily Magic</a> · <a href="README.md#what-i-missed">What I Missed</a> · <a href="README.md#labs">Labs</a> · <a href="assets/cards/">All card files</a></p>
 
@@ -108,12 +108,12 @@ A lesson card opens its note, with the source and the full lesson; a lab card op
 </details>
 
 <details open>
-<summary><b>January 2027</b> · 1 daily</summary>
+<summary><b>January 2027</b> · 1 daily, 1 catch-up</summary>
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center"><a href="days/day-040.md"><img src="assets/cards/day-040.png" width="100%" alt="Day 40: Newer models, older Python"></a><br><sub><b>Day 40 · <a href="days/day-040.md">Newer models, older Python</a></b><br>Like a child learning new words who starts spelling old ones the way great-grandma did.</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top" align="center"><a href="days/day-041.md"><img src="assets/cards/day-041.png" width="100%" alt="Day 41 · Catch-up · Jan 2025: Operator: an agent with a browser"></a><br><sub><b>Day 41 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-041.md">Operator: an agent with a browser</a></b><br>Like a helper using a web browser for you, who hands you the keyboard when it is time to type your password.</sub></td>
 <td width="33%"></td>
 </tr>
 </table>

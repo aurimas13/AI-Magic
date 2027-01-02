@@ -7,7 +7,7 @@
 <p align="center"><img src="assets/logo/stripe.svg" width="360" alt="Yellow, green and red stripe of the Lithuanian flag"/></p>
 
 <p align="center">
-<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-40%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
+<a href="#daily-magic"><img alt="day" src="https://img.shields.io/badge/Day-41%20--%20no%20end-006A44?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#how-it-works"><img alt="cadence" src="https://img.shields.io/badge/Cadence-daily%2006%3A50%20EET-C1272D?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#visual-glossary"><img alt="eli5" src="https://img.shields.io/badge/Style-ELI5%20visuals-FDB913?style=for-the-badge&labelColor=00402A"/></a>
 <a href="#what-i-missed"><img alt="catch-up" src="https://img.shields.io/badge/Catch--up-Oct%202024%20--%20Dec%202025-006A44?style=for-the-badge&labelColor=00402A"/></a>
@@ -143,6 +143,7 @@ the words explained simply and something to try); **Timestamp** jumps straight t
 | 38 | 2026-12-30 | 🕰️ [Stargate and the compute race](days/day-038.md) | A new company to invest $500B over four years in AI infrastructure for OpenAI in the US, with $100B deployed at once. | OpenAI | [§ Announcing The Stargate Project](https://openai.com/index/announcing-the-stargate-project/) | **[Beginner]** |
 | 39 | 2026-12-31 | [Prompt, context, then harness](days/day-039.md) | How the job title moved from prompt engineer (2023) to context engineer (mid-2025) to harness engineer (this year). | Jediah Katz, SpaceXAI | [▶ 00:00](https://www.youtube.com/watch?v=7Y4sbZgBdnc&t=0s) | **[Medium]** |
 | 40 | 2027-01-01 | [Newer models, older Python](days/day-040.md) | Dex Horthy reports slop patterns growing in newer models, such as %-format strings returning where f-strings were the default. | Dex Horthy, Factory | [▶ 08:46](https://www.youtube.com/watch?v=-NFMsM2y0Vk&t=526s) | **[Medium]** |
+| 41 | 2027-01-02 | 🕰️ [Operator: an agent with a browser](days/day-041.md) | A research-preview agent with its own browser: it fills in forms and orders groceries, and hands back for logins and payments. | OpenAI | [§ How Operator works](https://openai.com/index/introducing-operator/) | **[Beginner]** |
 
 # Gallery
 
@@ -153,9 +154,9 @@ each exactly as it was posted on every platform, with its idea in one line. Clic
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><a href="days/day-038.md"><img src="assets/cards/day-038.png" width="100%" alt="Day 38 · Catch-up · Jan 2025: Stargate and the compute race"></a><br><sub><b>Day 38 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-038.md">Stargate and the compute race</a></b><br>Like a town agreeing to build giant power stations before anyone has bought the new kettles.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-039.md"><img src="assets/cards/day-039.png" width="100%" alt="Day 39: Prompt, context, then harness"></a><br><sub><b>Day 39 · <a href="days/day-039.md">Prompt, context, then harness</a></b><br>First you learn to ask nicely, then to pack the right lunchbox, then to build the whole kitchen.</sub></td>
 <td width="33%" valign="top" align="center"><a href="days/day-040.md"><img src="assets/cards/day-040.png" width="100%" alt="Day 40: Newer models, older Python"></a><br><sub><b>Day 40 · <a href="days/day-040.md">Newer models, older Python</a></b><br>Like a child learning new words who starts spelling old ones the way great-grandma did.</sub></td>
+<td width="33%" valign="top" align="center"><a href="days/day-041.md"><img src="assets/cards/day-041.png" width="100%" alt="Day 41 · Catch-up · Jan 2025: Operator: an agent with a browser"></a><br><sub><b>Day 41 · 🕰️ Catch-up · Jan 2025 · <a href="days/day-041.md">Operator: an agent with a browser</a></b><br>Like a helper using a web browser for you, who hands you the keyboard when it is time to type your password.</sub></td>
 </tr>
 </table>
 
@@ -179,9 +180,10 @@ each from its primary source (the paper, the launch post or the docs). A month f
 | Dec 2024 | o1 and paying for thinking time (OpenAI, ChatGPT Pro) | [Day 13](days/day-013.md) |
 | Dec 2024 | o3 (preview) breaks ARC-AGI (ARC Prize, OpenAI o3 results) | [Day 27](days/day-027.md) |
 | Jan 2025 | DeepSeek-R1: reasoning from RL (DeepSeek, R1 release) | [Day 34](days/day-034.md) |
+| Jan 2025 | Operator: an agent with a browser (OpenAI, Operator research preview) | [Day 41](days/day-041.md) |
 | Jan 2025 | Stargate and the compute race (OpenAI, Stargate Project) | [Day 38](days/day-038.md) |
 
-**Next catch-up:** Saturday 2 January 2027 - Operator: an agent with a browser
+**Next catch-up:** Wednesday 6 January 2027 - Deep Research
 
 # Labs
 
@@ -245,6 +247,7 @@ Blog posts, threads and essays used as sources, each added on the day it is shar
 | 7 | OpenAI o3 Breakthrough High Score on ARC-AGI-Pub | o3 (preview) scored 75.7% on ARC-AGI-1, 87.5% with 172x the compute, on a test that took 4 years to go from 0% to 5%. ([Day 27](days/day-027.md)) | [OpenAI o3 Breakthrough High Score on ARC-AGI-Pub](https://arcprize.org/blog/oai-o3-pub-breakthrough) |
 | 8 | DeepSeek-R1 Release | An open-weights reasoning model under the MIT licence, trained with large-scale RL (GRPO), on par with OpenAI o1 by its makers' tests. ([Day 34](days/day-034.md)) | [DeepSeek-R1 Release](https://api-docs.deepseek.com/news/news250120) |
 | 9 | Announcing The Stargate Project | A new company to invest $500B over four years in AI infrastructure for OpenAI in the US, with $100B deployed at once. ([Day 38](days/day-038.md)) | [Announcing The Stargate Project](https://openai.com/index/announcing-the-stargate-project/) |
+| 10 | Introducing Operator | A research-preview agent with its own browser: it fills in forms and orders groceries, and hands back for logins and payments. ([Day 41](days/day-041.md)) | [Introducing Operator](https://openai.com/index/introducing-operator/) |
 
 # Worthy Publications
 
@@ -292,6 +295,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Code mode | Letting the model write code that calls tools, instead of calling each tool directly. | [Day 21](days/day-021.md) |
 | Compute | The computing power (chips running for hours) used to train and run AI models. | [Day 38](days/day-038.md) |
 | Computer use | An AI controlling a computer through screenshots, mouse moves and key presses, like a person would. | [Day 7](days/day-007.md) |
+| Computer-Using Agent (CUA) | The model behind Operator, trained to use screens like a person: buttons, menus and text boxes. | [Day 41](days/day-041.md) |
 | Context engineering | Choosing exactly what the model gets to read before it answers, assembled by code, not by hand. | [Day 39](days/day-039.md) |
 | Control plane | The central place that decides and records what each agent is allowed to do. | [Day 33](days/day-033.md) |
 | Cyclomatic complexity | A count of the paths through a piece of code; more paths means harder to follow and test. | [Day 18](days/day-018.md) |
@@ -335,6 +339,7 @@ Repositories and tools used as sources, each added on the day it is shared.
 | Software factory | A setup where agents turn a steady stream of tasks into shipped code with little human help. | [Day 6](days/day-006.md) |
 | State machine | A system that is always in one named state and moves between states by rules. | [Day 35](days/day-035.md) |
 | Structured program theorem | Böhm and Jacopini's result: sequence, choice and repetition are enough to write any program. | [Day 36](days/day-036.md) |
+| Takeover mode | When the agent steps aside so you can type private things like passwords yourself. | [Day 41](days/day-041.md) |
 | Test-time compute | Extra computing a model spends while answering, such as trying many attempts. | [Day 27](days/day-027.md) |
 | Throughput | How much finished work comes out the end of a process per day, not how much starts. | [Day 37](days/day-037.md) |
 | Trough of disillusionment | The slump after the hype, when a new technology disappoints before it finally pays off. | [Day 29](days/day-029.md) |
